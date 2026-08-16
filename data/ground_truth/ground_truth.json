@@ -1,0 +1,1227 @@
+[
+  {
+    "incident_number": "INC-2026-00001",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.921
+  },
+  {
+    "incident_number": "INC-2026-00002",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.927
+  },
+  {
+    "incident_number": "INC-2026-00003",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.854
+  },
+  {
+    "incident_number": "INC-2026-00004",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.873
+  },
+  {
+    "incident_number": "INC-2026-00005",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.854
+  },
+  {
+    "incident_number": "INC-2026-00006",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.866
+  },
+  {
+    "incident_number": "INC-2026-00007",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.901
+  },
+  {
+    "incident_number": "INC-2026-00008",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.858
+  },
+  {
+    "incident_number": "INC-2026-00009",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.962
+  },
+  {
+    "incident_number": "INC-2026-00010",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.979
+  },
+  {
+    "incident_number": "INC-2026-00011",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.859
+  },
+  {
+    "incident_number": "INC-2026-00012",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.957
+  },
+  {
+    "incident_number": "INC-2026-00013",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.894
+  },
+  {
+    "incident_number": "INC-2026-00014",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.98
+  },
+  {
+    "incident_number": "INC-2026-00015",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.957
+  },
+  {
+    "incident_number": "INC-2026-00016",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.891
+  },
+  {
+    "incident_number": "INC-2026-00017",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.874
+  },
+  {
+    "incident_number": "INC-2026-00018",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.98
+  },
+  {
+    "incident_number": "INC-2026-00019",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.882
+  },
+  {
+    "incident_number": "INC-2026-00020",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.901
+  },
+  {
+    "incident_number": "INC-2026-00021",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.88
+  },
+  {
+    "incident_number": "INC-2026-00022",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.91
+  },
+  {
+    "incident_number": "INC-2026-00023",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.904
+  },
+  {
+    "incident_number": "INC-2026-00024",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.908
+  },
+  {
+    "incident_number": "INC-2026-00025",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.977
+  },
+  {
+    "incident_number": "INC-2026-00026",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.904
+  },
+  {
+    "incident_number": "INC-2026-00027",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.864
+  },
+  {
+    "incident_number": "INC-2026-00028",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.904
+  },
+  {
+    "incident_number": "INC-2026-00029",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.888
+  },
+  {
+    "incident_number": "INC-2026-00030",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.909
+  },
+  {
+    "incident_number": "INC-2026-00031",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.962
+  },
+  {
+    "incident_number": "INC-2026-00032",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.861
+  },
+  {
+    "incident_number": "INC-2026-00033",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.873
+  },
+  {
+    "incident_number": "INC-2026-00034",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.855
+  },
+  {
+    "incident_number": "INC-2026-00035",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.971
+  },
+  {
+    "incident_number": "INC-2026-00036",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.951
+  },
+  {
+    "incident_number": "INC-2026-00037",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.851
+  },
+  {
+    "incident_number": "INC-2026-00038",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.889
+  },
+  {
+    "incident_number": "INC-2026-00039",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.953
+  },
+  {
+    "incident_number": "INC-2026-00040",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.889
+  },
+  {
+    "incident_number": "INC-2026-00041",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.972
+  },
+  {
+    "incident_number": "INC-2026-00042",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.982
+  },
+  {
+    "incident_number": "INC-2026-00043",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.857
+  },
+  {
+    "incident_number": "INC-2026-00044",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.863
+  },
+  {
+    "incident_number": "INC-2026-00045",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.989
+  },
+  {
+    "incident_number": "INC-2026-00046",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.929
+  },
+  {
+    "incident_number": "INC-2026-00047",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.893
+  },
+  {
+    "incident_number": "INC-2026-00048",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.944
+  },
+  {
+    "incident_number": "INC-2026-00049",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.863
+  },
+  {
+    "incident_number": "INC-2026-00050",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.954
+  },
+  {
+    "incident_number": "INC-2026-00051",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.938
+  },
+  {
+    "incident_number": "INC-2026-00052",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.975
+  },
+  {
+    "incident_number": "INC-2026-00053",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.954
+  },
+  {
+    "incident_number": "INC-2026-00054",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.9
+  },
+  {
+    "incident_number": "INC-2026-00055",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.871
+  },
+  {
+    "incident_number": "INC-2026-00056",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.87
+  },
+  {
+    "incident_number": "INC-2026-00057",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.955
+  },
+  {
+    "incident_number": "INC-2026-00058",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.865
+  },
+  {
+    "incident_number": "INC-2026-00059",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.985
+  },
+  {
+    "incident_number": "INC-2026-00060",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.861
+  },
+  {
+    "incident_number": "INC-2026-00061",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.885
+  },
+  {
+    "incident_number": "INC-2026-00062",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.877
+  },
+  {
+    "incident_number": "INC-2026-00063",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.91
+  },
+  {
+    "incident_number": "INC-2026-00064",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.901
+  },
+  {
+    "incident_number": "INC-2026-00065",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.951
+  },
+  {
+    "incident_number": "INC-2026-00066",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.94
+  },
+  {
+    "incident_number": "INC-2026-00067",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.877
+  },
+  {
+    "incident_number": "INC-2026-00068",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.957
+  },
+  {
+    "incident_number": "INC-2026-00069",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.987
+  },
+  {
+    "incident_number": "INC-2026-00070",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.974
+  },
+  {
+    "incident_number": "INC-2026-00071",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.953
+  },
+  {
+    "incident_number": "INC-2026-00072",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.862
+  },
+  {
+    "incident_number": "INC-2026-00073",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.875
+  },
+  {
+    "incident_number": "INC-2026-00074",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.926
+  },
+  {
+    "incident_number": "INC-2026-00075",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.909
+  },
+  {
+    "incident_number": "INC-2026-00076",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.921
+  },
+  {
+    "incident_number": "INC-2026-00077",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.857
+  },
+  {
+    "incident_number": "INC-2026-00078",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.918
+  },
+  {
+    "incident_number": "INC-2026-00079",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.935
+  },
+  {
+    "incident_number": "INC-2026-00080",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.95
+  },
+  {
+    "incident_number": "INC-2026-00081",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.888
+  },
+  {
+    "incident_number": "INC-2026-00082",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.969
+  },
+  {
+    "incident_number": "INC-2026-00083",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.989
+  },
+  {
+    "incident_number": "INC-2026-00084",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.951
+  },
+  {
+    "incident_number": "INC-2026-00085",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.934
+  },
+  {
+    "incident_number": "INC-2026-00086",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.929
+  },
+  {
+    "incident_number": "INC-2026-00087",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.927
+  },
+  {
+    "incident_number": "INC-2026-00088",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.959
+  },
+  {
+    "incident_number": "INC-2026-00089",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.969
+  },
+  {
+    "incident_number": "INC-2026-00090",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.949
+  },
+  {
+    "incident_number": "INC-2026-00091",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.908
+  },
+  {
+    "incident_number": "INC-2026-00092",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.969
+  },
+  {
+    "incident_number": "INC-2026-00093",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.948
+  },
+  {
+    "incident_number": "INC-2026-00094",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.986
+  },
+  {
+    "incident_number": "INC-2026-00095",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.963
+  },
+  {
+    "incident_number": "INC-2026-00096",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.958
+  },
+  {
+    "incident_number": "INC-2026-00097",
+    "root_cause": "Memory leak in application service",
+    "category": "Application",
+    "fix": "Patch memory leak and restart affected pods",
+    "evidence": [
+      "Memory utilization continuously increasing",
+      "Application restart temporarily resolves issue",
+      "Recent application code change detected"
+    ],
+    "expected_confidence": 0.931
+  },
+  {
+    "incident_number": "INC-2026-00098",
+    "root_cause": "External payment dependency degradation",
+    "category": "Dependency",
+    "fix": "Failover to secondary payment provider",
+    "evidence": [
+      "External dependency latency increased",
+      "Payment timeout errors increased",
+      "Internal infrastructure remained healthy"
+    ],
+    "expected_confidence": 0.954
+  },
+  {
+    "incident_number": "INC-2026-00099",
+    "root_cause": "Incorrect application configuration",
+    "category": "Configuration",
+    "fix": "Restore validated production configuration",
+    "evidence": [
+      "Configuration changed immediately before incident",
+      "Error rate increased after deployment",
+      "Rollback restores service"
+    ],
+    "expected_confidence": 0.926
+  },
+  {
+    "incident_number": "INC-2026-00100",
+    "root_cause": "Database connection pool misconfiguration",
+    "category": "Configuration",
+    "fix": "Increase connection pool size and restore recommended timeout settings",
+    "evidence": [
+      "Database connection utilization > 90%",
+      "Connection pool exhausted errors",
+      "Latency increased after deployment",
+      "Recent configuration change detected"
+    ],
+    "expected_confidence": 0.85
+  }
+]

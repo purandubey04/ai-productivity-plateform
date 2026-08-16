@@ -1,0 +1,92 @@
+[
+  {
+    "source_service": "Notification Service",
+    "target_service": "Email Gateway",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Notification Service",
+    "target_service": "SMS Gateway",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Policy Service",
+    "target_service": "Customer Service",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Policy Service",
+    "target_service": "Database",
+    "relationship": "depends_on",
+    "critical": true
+  },
+  {
+    "source_service": "Policy Service",
+    "target_service": "Authentication Service",
+    "relationship": "depends_on",
+    "critical": true
+  },
+  {
+    "source_service": "Claims Service",
+    "target_service": "Customer Service",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Claims Service",
+    "target_service": "Document Service",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Claims Service",
+    "target_service": "Database",
+    "relationship": "depends_on",
+    "critical": true
+  },
+  {
+    "source_service": "Payment Service",
+    "target_service": "Policy Service",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Payment Service",
+    "target_service": "Database",
+    "relationship": "depends_on",
+    "critical": true
+  },
+  {
+    "source_service": "Payment Service",
+    "target_service": "Payment Gateway",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Customer Service",
+    "target_service": "Database",
+    "relationship": "depends_on",
+    "critical": true
+  },
+  {
+    "source_service": "Customer Service",
+    "target_service": "Authentication Service",
+    "relationship": "depends_on",
+    "critical": true
+  },
+  {
+    "source_service": "Document Service",
+    "target_service": "Object Storage",
+    "relationship": "depends_on",
+    "critical": false
+  },
+  {
+    "source_service": "Document Service",
+    "target_service": "Database",
+    "relationship": "depends_on",
+    "critical": true
+  }
+]

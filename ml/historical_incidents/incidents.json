@@ -1,0 +1,92 @@
+[
+  {
+    "incident_id": "INC-0912",
+    "service": "payment-service",
+    "severity": "P1",
+    "description": "Payment requests failing because database connection pool is exhausted",
+    "root_cause": "Database connection pool exhaustion",
+    "resolution": "Increased database pool size and fixed connection leak",
+    "resolution_hours": 4.5
+  },
+  {
+    "incident_id": "INC-0844",
+    "service": "payment-service",
+    "severity": "P1",
+    "description": "Payment API experiencing database connection timeout and high latency",
+    "root_cause": "Database connection timeout",
+    "resolution": "Optimized database connections and increased timeout threshold",
+    "resolution_hours": 5.0
+  },
+  {
+    "incident_id": "INC-0771",
+    "service": "payment-service",
+    "severity": "P2",
+    "description": "Payment processing latency increased due to slow database queries",
+    "root_cause": "Slow database queries",
+    "resolution": "Optimized SQL queries and added indexes",
+    "resolution_hours": 6.0
+  },
+  {
+    "incident_id": "INC-0655",
+    "service": "order-service",
+    "severity": "P1",
+    "description": "Order API unavailable because database connection limit was reached",
+    "root_cause": "Database connection limit reached",
+    "resolution": "Increased connection limits and restarted affected services",
+    "resolution_hours": 3.5
+  },
+  {
+    "incident_id": "INC-0521",
+    "service": "payment-service",
+    "severity": "P2",
+    "description": "Payment failures caused by increased database latency",
+    "root_cause": "Database latency",
+    "resolution": "Database optimization and query tuning",
+    "resolution_hours": 4.0
+  },
+  {
+    "incident_id": "INC-0433",
+    "service": "customer-service",
+    "severity": "P2",
+    "description": "Customer API returning HTTP 500 errors after deployment",
+    "root_cause": "Application deployment configuration error",
+    "resolution": "Rolled back deployment and corrected configuration",
+    "resolution_hours": 2.5
+  },
+  {
+    "incident_id": "INC-0388",
+    "service": "notification-service",
+    "severity": "P2",
+    "description": "Notification delivery delayed because message queue was overloaded",
+    "root_cause": "Message queue overload",
+    "resolution": "Scaled message consumers",
+    "resolution_hours": 3.0
+  },
+  {
+    "incident_id": "INC-0299",
+    "service": "payment-service",
+    "severity": "P1",
+    "description": "Payment service experienced repeated database connection failures",
+    "root_cause": "Database connection pool exhaustion",
+    "resolution": "Restarted service and increased database connection pool",
+    "resolution_hours": 4.0
+  },
+  {
+    "incident_id": "INC-0211",
+    "service": "payment-service",
+    "severity": "P2",
+    "description": "Payment API latency increased due to database resource saturation",
+    "root_cause": "Database resource saturation",
+    "resolution": "Increased database resources and optimized workload",
+    "resolution_hours": 7.0
+  },
+  {
+    "incident_id": "INC-0155",
+    "service": "order-service",
+    "severity": "P2",
+    "description": "Order creation failed because application could not connect to database",
+    "root_cause": "Database connectivity failure",
+    "resolution": "Database connectivity restored",
+    "resolution_hours": 2.0
+  }
+]

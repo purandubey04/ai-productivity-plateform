@@ -1,0 +1,134 @@
+[
+  {
+    "service": "Notification Service",
+    "technology": "Python",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Notification Service",
+    "technology": "Kafka",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Notification Service",
+    "technology": "Email Gateway",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Policy Service",
+    "technology": "Python",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Policy Service",
+    "technology": "FastAPI",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Policy Service",
+    "technology": "PostgreSQL",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Policy Service",
+    "technology": "Redis",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Claims Service",
+    "technology": "Java",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Claims Service",
+    "technology": "Spring Boot",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Claims Service",
+    "technology": "PostgreSQL",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Claims Service",
+    "technology": "Kafka",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Payment Service",
+    "technology": "Java",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Payment Service",
+    "technology": "Spring Boot",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Payment Service",
+    "technology": "PostgreSQL",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Payment Service",
+    "technology": "Kafka",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Payment Service",
+    "technology": "Redis",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Customer Service",
+    "technology": "Python",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Customer Service",
+    "technology": "FastAPI",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Customer Service",
+    "technology": "PostgreSQL",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Document Service",
+    "technology": "Java",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Document Service",
+    "technology": "Spring Boot",
+    "version": "mock",
+    "environment": "production"
+  },
+  {
+    "service": "Document Service",
+    "technology": "Object Storage",
+    "version": "mock",
+    "environment": "production"
+  }
+]

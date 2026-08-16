@@ -1,0 +1,3325 @@
+{
+  "incidents": [
+    {
+      "incident_number": "INC-2026-00001",
+      "time": {
+        "manual_time_minutes": 508.2,
+        "ai_time_minutes": 2.18,
+        "time_saved_minutes": 506.02,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 570.87,
+        "ai_cost": 2.4109,
+        "cost_saved": 568.46,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.43,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00002",
+      "time": {
+        "manual_time_minutes": 570.0,
+        "ai_time_minutes": 2.58,
+        "time_saved_minutes": 567.42,
+        "time_saved_percent": 99.55
+      },
+      "cost": {
+        "manual_cost": 653.33,
+        "ai_cost": 2.8303,
+        "cost_saved": 650.5,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.46,
+      "productivity_gain_percent": 99.55
+    },
+    {
+      "incident_number": "INC-2026-00003",
+      "time": {
+        "manual_time_minutes": 549.0,
+        "ai_time_minutes": 1.95,
+        "time_saved_minutes": 547.05,
+        "time_saved_percent": 99.64
+      },
+      "cost": {
+        "manual_cost": 638.91,
+        "ai_cost": 2.1515,
+        "cost_saved": 636.76,
+        "cost_saved_percent": 99.66
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.12,
+      "productivity_gain_percent": 99.64
+    },
+    {
+      "incident_number": "INC-2026-00004",
+      "time": {
+        "manual_time_minutes": 440.4,
+        "ai_time_minutes": 2.17,
+        "time_saved_minutes": 438.23,
+        "time_saved_percent": 99.51
+      },
+      "cost": {
+        "manual_cost": 496.74,
+        "ai_cost": 2.3871,
+        "cost_saved": 494.35,
+        "cost_saved_percent": 99.52
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.3,
+      "productivity_gain_percent": 99.51
+    },
+    {
+      "incident_number": "INC-2026-00005",
+      "time": {
+        "manual_time_minutes": 534.0,
+        "ai_time_minutes": 2.14,
+        "time_saved_minutes": 531.86,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 619.25,
+        "ai_cost": 2.3603,
+        "cost_saved": 616.89,
+        "cost_saved_percent": 99.62
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.86,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00006",
+      "time": {
+        "manual_time_minutes": 580.2,
+        "ai_time_minutes": 2.21,
+        "time_saved_minutes": 577.99,
+        "time_saved_percent": 99.62
+      },
+      "cost": {
+        "manual_cost": 651.54,
+        "ai_cost": 2.4371,
+        "cost_saved": 649.1,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.63,
+      "productivity_gain_percent": 99.62
+    },
+    {
+      "incident_number": "INC-2026-00007",
+      "time": {
+        "manual_time_minutes": 454.8,
+        "ai_time_minutes": 2.44,
+        "time_saved_minutes": 452.36,
+        "time_saved_percent": 99.46
+      },
+      "cost": {
+        "manual_cost": 476.01,
+        "ai_cost": 2.687,
+        "cost_saved": 473.32,
+        "cost_saved_percent": 99.44
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.54,
+      "productivity_gain_percent": 99.46
+    },
+    {
+      "incident_number": "INC-2026-00008",
+      "time": {
+        "manual_time_minutes": 600.6,
+        "ai_time_minutes": 1.91,
+        "time_saved_minutes": 598.69,
+        "time_saved_percent": 99.68
+      },
+      "cost": {
+        "manual_cost": 658.36,
+        "ai_cost": 2.1139,
+        "cost_saved": 656.25,
+        "cost_saved_percent": 99.68
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.98,
+      "productivity_gain_percent": 99.68
+    },
+    {
+      "incident_number": "INC-2026-00009",
+      "time": {
+        "manual_time_minutes": 611.4,
+        "ai_time_minutes": 2.26,
+        "time_saved_minutes": 609.14,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 688.5,
+        "ai_cost": 2.4945,
+        "cost_saved": 686.01,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.15,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00010",
+      "time": {
+        "manual_time_minutes": 526.2,
+        "ai_time_minutes": 2.33,
+        "time_saved_minutes": 523.87,
+        "time_saved_percent": 99.56
+      },
+      "cost": {
+        "manual_cost": 625.43,
+        "ai_cost": 2.5643,
+        "cost_saved": 622.87,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.73,
+      "productivity_gain_percent": 99.56
+    },
+    {
+      "incident_number": "INC-2026-00011",
+      "time": {
+        "manual_time_minutes": 585.6,
+        "ai_time_minutes": 2.46,
+        "time_saved_minutes": 583.14,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 635.92,
+        "ai_cost": 2.7049,
+        "cost_saved": 633.22,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.72,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00012",
+      "time": {
+        "manual_time_minutes": 538.2,
+        "ai_time_minutes": 2.12,
+        "time_saved_minutes": 536.08,
+        "time_saved_percent": 99.61
+      },
+      "cost": {
+        "manual_cost": 580.43,
+        "ai_cost": 2.3384,
+        "cost_saved": 578.09,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.93,
+      "productivity_gain_percent": 99.61
+    },
+    {
+      "incident_number": "INC-2026-00013",
+      "time": {
+        "manual_time_minutes": 582.0,
+        "ai_time_minutes": 2.19,
+        "time_saved_minutes": 579.81,
+        "time_saved_percent": 99.62
+      },
+      "cost": {
+        "manual_cost": 666.76,
+        "ai_cost": 2.4086,
+        "cost_saved": 664.35,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.66,
+      "productivity_gain_percent": 99.62
+    },
+    {
+      "incident_number": "INC-2026-00014",
+      "time": {
+        "manual_time_minutes": 501.6,
+        "ai_time_minutes": 2.51,
+        "time_saved_minutes": 499.09,
+        "time_saved_percent": 99.5
+      },
+      "cost": {
+        "manual_cost": 559.41,
+        "ai_cost": 2.7686,
+        "cost_saved": 556.64,
+        "cost_saved_percent": 99.51
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.32,
+      "productivity_gain_percent": 99.5
+    },
+    {
+      "incident_number": "INC-2026-00015",
+      "time": {
+        "manual_time_minutes": 546.6,
+        "ai_time_minutes": 2.33,
+        "time_saved_minutes": 544.27,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 606.25,
+        "ai_cost": 2.5609,
+        "cost_saved": 603.69,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.07,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00016",
+      "time": {
+        "manual_time_minutes": 513.6,
+        "ai_time_minutes": 2.17,
+        "time_saved_minutes": 511.43,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 575.79,
+        "ai_cost": 2.3999,
+        "cost_saved": 573.39,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.52,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00017",
+      "time": {
+        "manual_time_minutes": 416.4,
+        "ai_time_minutes": 2.19,
+        "time_saved_minutes": 414.21,
+        "time_saved_percent": 99.47
+      },
+      "cost": {
+        "manual_cost": 474.6,
+        "ai_cost": 2.4191,
+        "cost_saved": 472.18,
+        "cost_saved_percent": 99.49
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 6.9,
+      "productivity_gain_percent": 99.47
+    },
+    {
+      "incident_number": "INC-2026-00018",
+      "time": {
+        "manual_time_minutes": 484.2,
+        "ai_time_minutes": 2.02,
+        "time_saved_minutes": 482.18,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 512.61,
+        "ai_cost": 2.2286,
+        "cost_saved": 510.38,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.04,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00019",
+      "time": {
+        "manual_time_minutes": 496.2,
+        "ai_time_minutes": 2.07,
+        "time_saved_minutes": 494.13,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 537.61,
+        "ai_cost": 2.2814,
+        "cost_saved": 535.33,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.24,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00020",
+      "time": {
+        "manual_time_minutes": 553.8,
+        "ai_time_minutes": 2.05,
+        "time_saved_minutes": 551.75,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 637.12,
+        "ai_cost": 2.2658,
+        "cost_saved": 634.85,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.2,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00021",
+      "time": {
+        "manual_time_minutes": 517.8,
+        "ai_time_minutes": 2.42,
+        "time_saved_minutes": 515.38,
+        "time_saved_percent": 99.53
+      },
+      "cost": {
+        "manual_cost": 577.45,
+        "ai_cost": 2.6712,
+        "cost_saved": 574.78,
+        "cost_saved_percent": 99.54
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.59,
+      "productivity_gain_percent": 99.53
+    },
+    {
+      "incident_number": "INC-2026-00022",
+      "time": {
+        "manual_time_minutes": 574.8,
+        "ai_time_minutes": 2.0,
+        "time_saved_minutes": 572.8,
+        "time_saved_percent": 99.65
+      },
+      "cost": {
+        "manual_cost": 604.35,
+        "ai_cost": 2.2078,
+        "cost_saved": 602.14,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.55,
+      "productivity_gain_percent": 99.65
+    },
+    {
+      "incident_number": "INC-2026-00023",
+      "time": {
+        "manual_time_minutes": 579.0,
+        "ai_time_minutes": 2.34,
+        "time_saved_minutes": 576.66,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 609.06,
+        "ai_cost": 2.5818,
+        "cost_saved": 606.48,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.61,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00024",
+      "time": {
+        "manual_time_minutes": 535.8,
+        "ai_time_minutes": 1.98,
+        "time_saved_minutes": 533.82,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 610.32,
+        "ai_cost": 2.1833,
+        "cost_saved": 608.14,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.9,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00025",
+      "time": {
+        "manual_time_minutes": 546.0,
+        "ai_time_minutes": 2.33,
+        "time_saved_minutes": 543.67,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 631.29,
+        "ai_cost": 2.5723,
+        "cost_saved": 628.72,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.06,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00026",
+      "time": {
+        "manual_time_minutes": 505.8,
+        "ai_time_minutes": 2.51,
+        "time_saved_minutes": 503.29,
+        "time_saved_percent": 99.5
+      },
+      "cost": {
+        "manual_cost": 586.34,
+        "ai_cost": 2.7613,
+        "cost_saved": 583.58,
+        "cost_saved_percent": 99.53
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.39,
+      "productivity_gain_percent": 99.5
+    },
+    {
+      "incident_number": "INC-2026-00027",
+      "time": {
+        "manual_time_minutes": 485.4,
+        "ai_time_minutes": 2.22,
+        "time_saved_minutes": 483.18,
+        "time_saved_percent": 99.54
+      },
+      "cost": {
+        "manual_cost": 516.17,
+        "ai_cost": 2.4523,
+        "cost_saved": 513.72,
+        "cost_saved_percent": 99.52
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.05,
+      "productivity_gain_percent": 99.54
+    },
+    {
+      "incident_number": "INC-2026-00028",
+      "time": {
+        "manual_time_minutes": 623.4,
+        "ai_time_minutes": 1.96,
+        "time_saved_minutes": 621.44,
+        "time_saved_percent": 99.69
+      },
+      "cost": {
+        "manual_cost": 696.05,
+        "ai_cost": 2.1688,
+        "cost_saved": 693.88,
+        "cost_saved_percent": 99.69
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.36,
+      "productivity_gain_percent": 99.69
+    },
+    {
+      "incident_number": "INC-2026-00029",
+      "time": {
+        "manual_time_minutes": 488.4,
+        "ai_time_minutes": 2.12,
+        "time_saved_minutes": 486.28,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 526.24,
+        "ai_cost": 2.3352,
+        "cost_saved": 523.9,
+        "cost_saved_percent": 99.56
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.1,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00030",
+      "time": {
+        "manual_time_minutes": 547.8,
+        "ai_time_minutes": 2.06,
+        "time_saved_minutes": 545.74,
+        "time_saved_percent": 99.62
+      },
+      "cost": {
+        "manual_cost": 635.95,
+        "ai_cost": 2.2736,
+        "cost_saved": 633.68,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.1,
+      "productivity_gain_percent": 99.62
+    },
+    {
+      "incident_number": "INC-2026-00031",
+      "time": {
+        "manual_time_minutes": 545.4,
+        "ai_time_minutes": 2.32,
+        "time_saved_minutes": 543.08,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 601.22,
+        "ai_cost": 2.5556,
+        "cost_saved": 598.66,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.05,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00032",
+      "time": {
+        "manual_time_minutes": 546.6,
+        "ai_time_minutes": 1.9,
+        "time_saved_minutes": 544.7,
+        "time_saved_percent": 99.65
+      },
+      "cost": {
+        "manual_cost": 599.1,
+        "ai_cost": 2.1076,
+        "cost_saved": 596.99,
+        "cost_saved_percent": 99.65
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.08,
+      "productivity_gain_percent": 99.65
+    },
+    {
+      "incident_number": "INC-2026-00033",
+      "time": {
+        "manual_time_minutes": 516.0,
+        "ai_time_minutes": 2.21,
+        "time_saved_minutes": 513.79,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 573.54,
+        "ai_cost": 2.4329,
+        "cost_saved": 571.11,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.56,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00034",
+      "time": {
+        "manual_time_minutes": 528.0,
+        "ai_time_minutes": 2.19,
+        "time_saved_minutes": 525.81,
+        "time_saved_percent": 99.59
+      },
+      "cost": {
+        "manual_cost": 595.38,
+        "ai_cost": 2.4104,
+        "cost_saved": 592.97,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.76,
+      "productivity_gain_percent": 99.59
+    },
+    {
+      "incident_number": "INC-2026-00035",
+      "time": {
+        "manual_time_minutes": 526.2,
+        "ai_time_minutes": 2.31,
+        "time_saved_minutes": 523.89,
+        "time_saved_percent": 99.56
+      },
+      "cost": {
+        "manual_cost": 575.38,
+        "ai_cost": 2.5429,
+        "cost_saved": 572.84,
+        "cost_saved_percent": 99.56
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.73,
+      "productivity_gain_percent": 99.56
+    },
+    {
+      "incident_number": "INC-2026-00036",
+      "time": {
+        "manual_time_minutes": 448.2,
+        "ai_time_minutes": 2.43,
+        "time_saved_minutes": 445.77,
+        "time_saved_percent": 99.46
+      },
+      "cost": {
+        "manual_cost": 470.18,
+        "ai_cost": 2.6727,
+        "cost_saved": 467.51,
+        "cost_saved_percent": 99.43
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.43,
+      "productivity_gain_percent": 99.46
+    },
+    {
+      "incident_number": "INC-2026-00037",
+      "time": {
+        "manual_time_minutes": 602.4,
+        "ai_time_minutes": 2.54,
+        "time_saved_minutes": 599.86,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 654.94,
+        "ai_cost": 2.7897,
+        "cost_saved": 652.15,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.0,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00038",
+      "time": {
+        "manual_time_minutes": 597.0,
+        "ai_time_minutes": 2.22,
+        "time_saved_minutes": 594.78,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 683.64,
+        "ai_cost": 2.444,
+        "cost_saved": 681.2,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.91,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00039",
+      "time": {
+        "manual_time_minutes": 468.0,
+        "ai_time_minutes": 2.36,
+        "time_saved_minutes": 465.64,
+        "time_saved_percent": 99.5
+      },
+      "cost": {
+        "manual_cost": 504.59,
+        "ai_cost": 2.6008,
+        "cost_saved": 501.99,
+        "cost_saved_percent": 99.48
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.76,
+      "productivity_gain_percent": 99.5
+    },
+    {
+      "incident_number": "INC-2026-00040",
+      "time": {
+        "manual_time_minutes": 611.4,
+        "ai_time_minutes": 2.13,
+        "time_saved_minutes": 609.27,
+        "time_saved_percent": 99.65
+      },
+      "cost": {
+        "manual_cost": 672.9,
+        "ai_cost": 2.3484,
+        "cost_saved": 670.55,
+        "cost_saved_percent": 99.65
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.15,
+      "productivity_gain_percent": 99.65
+    },
+    {
+      "incident_number": "INC-2026-00041",
+      "time": {
+        "manual_time_minutes": 616.8,
+        "ai_time_minutes": 1.91,
+        "time_saved_minutes": 614.89,
+        "time_saved_percent": 99.69
+      },
+      "cost": {
+        "manual_cost": 683.62,
+        "ai_cost": 2.1148,
+        "cost_saved": 681.51,
+        "cost_saved_percent": 99.69
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.25,
+      "productivity_gain_percent": 99.69
+    },
+    {
+      "incident_number": "INC-2026-00042",
+      "time": {
+        "manual_time_minutes": 532.2,
+        "ai_time_minutes": 2.39,
+        "time_saved_minutes": 529.81,
+        "time_saved_percent": 99.55
+      },
+      "cost": {
+        "manual_cost": 614.79,
+        "ai_cost": 2.6297,
+        "cost_saved": 612.16,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.83,
+      "productivity_gain_percent": 99.55
+    },
+    {
+      "incident_number": "INC-2026-00043",
+      "time": {
+        "manual_time_minutes": 532.8,
+        "ai_time_minutes": 2.18,
+        "time_saved_minutes": 530.62,
+        "time_saved_percent": 99.59
+      },
+      "cost": {
+        "manual_cost": 579.17,
+        "ai_cost": 2.3986,
+        "cost_saved": 576.77,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.84,
+      "productivity_gain_percent": 99.59
+    },
+    {
+      "incident_number": "INC-2026-00044",
+      "time": {
+        "manual_time_minutes": 518.4,
+        "ai_time_minutes": 2.32,
+        "time_saved_minutes": 516.08,
+        "time_saved_percent": 99.55
+      },
+      "cost": {
+        "manual_cost": 602.21,
+        "ai_cost": 2.5606,
+        "cost_saved": 599.65,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.6,
+      "productivity_gain_percent": 99.55
+    },
+    {
+      "incident_number": "INC-2026-00045",
+      "time": {
+        "manual_time_minutes": 682.2,
+        "ai_time_minutes": 1.95,
+        "time_saved_minutes": 680.25,
+        "time_saved_percent": 99.71
+      },
+      "cost": {
+        "manual_cost": 765.32,
+        "ai_cost": 2.1537,
+        "cost_saved": 763.17,
+        "cost_saved_percent": 99.72
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 11.34,
+      "productivity_gain_percent": 99.71
+    },
+    {
+      "incident_number": "INC-2026-00046",
+      "time": {
+        "manual_time_minutes": 488.4,
+        "ai_time_minutes": 2.13,
+        "time_saved_minutes": 486.27,
+        "time_saved_percent": 99.56
+      },
+      "cost": {
+        "manual_cost": 522.3,
+        "ai_cost": 2.3485,
+        "cost_saved": 519.95,
+        "cost_saved_percent": 99.55
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.1,
+      "productivity_gain_percent": 99.56
+    },
+    {
+      "incident_number": "INC-2026-00047",
+      "time": {
+        "manual_time_minutes": 529.8,
+        "ai_time_minutes": 2.1,
+        "time_saved_minutes": 527.7,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 583.75,
+        "ai_cost": 2.3184,
+        "cost_saved": 581.43,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.79,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00048",
+      "time": {
+        "manual_time_minutes": 497.4,
+        "ai_time_minutes": 2.08,
+        "time_saved_minutes": 495.32,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 549.87,
+        "ai_cost": 2.2916,
+        "cost_saved": 547.58,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.26,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00049",
+      "time": {
+        "manual_time_minutes": 522.6,
+        "ai_time_minutes": 2.06,
+        "time_saved_minutes": 520.54,
+        "time_saved_percent": 99.61
+      },
+      "cost": {
+        "manual_cost": 568.54,
+        "ai_cost": 2.271,
+        "cost_saved": 566.27,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.68,
+      "productivity_gain_percent": 99.61
+    },
+    {
+      "incident_number": "INC-2026-00050",
+      "time": {
+        "manual_time_minutes": 554.4,
+        "ai_time_minutes": 2.48,
+        "time_saved_minutes": 551.92,
+        "time_saved_percent": 99.55
+      },
+      "cost": {
+        "manual_cost": 641.43,
+        "ai_cost": 2.7392,
+        "cost_saved": 638.69,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.2,
+      "productivity_gain_percent": 99.55
+    },
+    {
+      "incident_number": "INC-2026-00051",
+      "time": {
+        "manual_time_minutes": 470.4,
+        "ai_time_minutes": 2.15,
+        "time_saved_minutes": 468.25,
+        "time_saved_percent": 99.54
+      },
+      "cost": {
+        "manual_cost": 532.24,
+        "ai_cost": 2.3786,
+        "cost_saved": 529.86,
+        "cost_saved_percent": 99.55
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.8,
+      "productivity_gain_percent": 99.54
+    },
+    {
+      "incident_number": "INC-2026-00052",
+      "time": {
+        "manual_time_minutes": 625.8,
+        "ai_time_minutes": 2.26,
+        "time_saved_minutes": 623.54,
+        "time_saved_percent": 99.64
+      },
+      "cost": {
+        "manual_cost": 653.65,
+        "ai_cost": 2.4958,
+        "cost_saved": 651.15,
+        "cost_saved_percent": 99.62
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.39,
+      "productivity_gain_percent": 99.64
+    },
+    {
+      "incident_number": "INC-2026-00053",
+      "time": {
+        "manual_time_minutes": 484.2,
+        "ai_time_minutes": 2.14,
+        "time_saved_minutes": 482.06,
+        "time_saved_percent": 99.56
+      },
+      "cost": {
+        "manual_cost": 545.29,
+        "ai_cost": 2.359,
+        "cost_saved": 542.93,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.03,
+      "productivity_gain_percent": 99.56
+    },
+    {
+      "incident_number": "INC-2026-00054",
+      "time": {
+        "manual_time_minutes": 544.8,
+        "ai_time_minutes": 2.45,
+        "time_saved_minutes": 542.35,
+        "time_saved_percent": 99.55
+      },
+      "cost": {
+        "manual_cost": 654.97,
+        "ai_cost": 2.6953,
+        "cost_saved": 652.27,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.04,
+      "productivity_gain_percent": 99.55
+    },
+    {
+      "incident_number": "INC-2026-00055",
+      "time": {
+        "manual_time_minutes": 465.6,
+        "ai_time_minutes": 1.96,
+        "time_saved_minutes": 463.64,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 514.23,
+        "ai_cost": 2.1607,
+        "cost_saved": 512.07,
+        "cost_saved_percent": 99.58
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.73,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00056",
+      "time": {
+        "manual_time_minutes": 586.8,
+        "ai_time_minutes": 1.92,
+        "time_saved_minutes": 584.88,
+        "time_saved_percent": 99.67
+      },
+      "cost": {
+        "manual_cost": 690.51,
+        "ai_cost": 2.1177,
+        "cost_saved": 688.39,
+        "cost_saved_percent": 99.69
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.75,
+      "productivity_gain_percent": 99.67
+    },
+    {
+      "incident_number": "INC-2026-00057",
+      "time": {
+        "manual_time_minutes": 562.2,
+        "ai_time_minutes": 1.86,
+        "time_saved_minutes": 560.34,
+        "time_saved_percent": 99.67
+      },
+      "cost": {
+        "manual_cost": 623.77,
+        "ai_cost": 2.055,
+        "cost_saved": 621.72,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.34,
+      "productivity_gain_percent": 99.67
+    },
+    {
+      "incident_number": "INC-2026-00058",
+      "time": {
+        "manual_time_minutes": 502.8,
+        "ai_time_minutes": 2.36,
+        "time_saved_minutes": 500.44,
+        "time_saved_percent": 99.53
+      },
+      "cost": {
+        "manual_cost": 538.51,
+        "ai_cost": 2.6003,
+        "cost_saved": 535.91,
+        "cost_saved_percent": 99.52
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.34,
+      "productivity_gain_percent": 99.53
+    },
+    {
+      "incident_number": "INC-2026-00059",
+      "time": {
+        "manual_time_minutes": 561.6,
+        "ai_time_minutes": 2.28,
+        "time_saved_minutes": 559.32,
+        "time_saved_percent": 99.59
+      },
+      "cost": {
+        "manual_cost": 636.19,
+        "ai_cost": 2.5114,
+        "cost_saved": 633.68,
+        "cost_saved_percent": 99.61
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.32,
+      "productivity_gain_percent": 99.59
+    },
+    {
+      "incident_number": "INC-2026-00060",
+      "time": {
+        "manual_time_minutes": 496.8,
+        "ai_time_minutes": 1.97,
+        "time_saved_minutes": 494.83,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 554.92,
+        "ai_cost": 2.1726,
+        "cost_saved": 552.75,
+        "cost_saved_percent": 99.61
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.25,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00061",
+      "time": {
+        "manual_time_minutes": 513.6,
+        "ai_time_minutes": 1.98,
+        "time_saved_minutes": 511.62,
+        "time_saved_percent": 99.61
+      },
+      "cost": {
+        "manual_cost": 585.6,
+        "ai_cost": 2.1867,
+        "cost_saved": 583.41,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.53,
+      "productivity_gain_percent": 99.61
+    },
+    {
+      "incident_number": "INC-2026-00062",
+      "time": {
+        "manual_time_minutes": 556.2,
+        "ai_time_minutes": 1.9,
+        "time_saved_minutes": 554.3,
+        "time_saved_percent": 99.66
+      },
+      "cost": {
+        "manual_cost": 632.63,
+        "ai_cost": 2.0972,
+        "cost_saved": 630.53,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.24,
+      "productivity_gain_percent": 99.66
+    },
+    {
+      "incident_number": "INC-2026-00063",
+      "time": {
+        "manual_time_minutes": 597.6,
+        "ai_time_minutes": 1.81,
+        "time_saved_minutes": 595.79,
+        "time_saved_percent": 99.7
+      },
+      "cost": {
+        "manual_cost": 653.07,
+        "ai_cost": 2.0028,
+        "cost_saved": 651.07,
+        "cost_saved_percent": 99.69
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.93,
+      "productivity_gain_percent": 99.7
+    },
+    {
+      "incident_number": "INC-2026-00064",
+      "time": {
+        "manual_time_minutes": 605.4,
+        "ai_time_minutes": 2.21,
+        "time_saved_minutes": 603.19,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 652.05,
+        "ai_cost": 2.4371,
+        "cost_saved": 649.61,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.05,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00065",
+      "time": {
+        "manual_time_minutes": 549.6,
+        "ai_time_minutes": 2.02,
+        "time_saved_minutes": 547.58,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 595.7,
+        "ai_cost": 2.2268,
+        "cost_saved": 593.47,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.13,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00066",
+      "time": {
+        "manual_time_minutes": 554.4,
+        "ai_time_minutes": 2.4,
+        "time_saved_minutes": 552.0,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 657.14,
+        "ai_cost": 2.6467,
+        "cost_saved": 654.49,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.2,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00067",
+      "time": {
+        "manual_time_minutes": 626.4,
+        "ai_time_minutes": 1.96,
+        "time_saved_minutes": 624.44,
+        "time_saved_percent": 99.69
+      },
+      "cost": {
+        "manual_cost": 708.39,
+        "ai_cost": 2.1688,
+        "cost_saved": 706.22,
+        "cost_saved_percent": 99.69
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.41,
+      "productivity_gain_percent": 99.69
+    },
+    {
+      "incident_number": "INC-2026-00068",
+      "time": {
+        "manual_time_minutes": 559.2,
+        "ai_time_minutes": 2.18,
+        "time_saved_minutes": 557.02,
+        "time_saved_percent": 99.61
+      },
+      "cost": {
+        "manual_cost": 627.4,
+        "ai_cost": 2.4015,
+        "cost_saved": 625.0,
+        "cost_saved_percent": 99.62
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.28,
+      "productivity_gain_percent": 99.61
+    },
+    {
+      "incident_number": "INC-2026-00069",
+      "time": {
+        "manual_time_minutes": 586.2,
+        "ai_time_minutes": 2.01,
+        "time_saved_minutes": 584.19,
+        "time_saved_percent": 99.66
+      },
+      "cost": {
+        "manual_cost": 669.84,
+        "ai_cost": 2.2238,
+        "cost_saved": 667.62,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.74,
+      "productivity_gain_percent": 99.66
+    },
+    {
+      "incident_number": "INC-2026-00070",
+      "time": {
+        "manual_time_minutes": 514.2,
+        "ai_time_minutes": 2.58,
+        "time_saved_minutes": 511.62,
+        "time_saved_percent": 99.5
+      },
+      "cost": {
+        "manual_cost": 576.94,
+        "ai_cost": 2.8371,
+        "cost_saved": 574.1,
+        "cost_saved_percent": 99.51
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.53,
+      "productivity_gain_percent": 99.5
+    },
+    {
+      "incident_number": "INC-2026-00071",
+      "time": {
+        "manual_time_minutes": 573.0,
+        "ai_time_minutes": 1.96,
+        "time_saved_minutes": 571.04,
+        "time_saved_percent": 99.66
+      },
+      "cost": {
+        "manual_cost": 631.02,
+        "ai_cost": 2.16,
+        "cost_saved": 628.86,
+        "cost_saved_percent": 99.66
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.52,
+      "productivity_gain_percent": 99.66
+    },
+    {
+      "incident_number": "INC-2026-00072",
+      "time": {
+        "manual_time_minutes": 573.0,
+        "ai_time_minutes": 2.3,
+        "time_saved_minutes": 570.7,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 638.13,
+        "ai_cost": 2.5326,
+        "cost_saved": 635.6,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.51,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00073",
+      "time": {
+        "manual_time_minutes": 501.6,
+        "ai_time_minutes": 2.2,
+        "time_saved_minutes": 499.4,
+        "time_saved_percent": 99.56
+      },
+      "cost": {
+        "manual_cost": 566.84,
+        "ai_cost": 2.4301,
+        "cost_saved": 564.41,
+        "cost_saved_percent": 99.57
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.32,
+      "productivity_gain_percent": 99.56
+    },
+    {
+      "incident_number": "INC-2026-00074",
+      "time": {
+        "manual_time_minutes": 641.4,
+        "ai_time_minutes": 2.19,
+        "time_saved_minutes": 639.21,
+        "time_saved_percent": 99.66
+      },
+      "cost": {
+        "manual_cost": 726.21,
+        "ai_cost": 2.4193,
+        "cost_saved": 723.79,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.65,
+      "productivity_gain_percent": 99.66
+    },
+    {
+      "incident_number": "INC-2026-00075",
+      "time": {
+        "manual_time_minutes": 598.2,
+        "ai_time_minutes": 1.97,
+        "time_saved_minutes": 596.23,
+        "time_saved_percent": 99.67
+      },
+      "cost": {
+        "manual_cost": 693.24,
+        "ai_cost": 2.1811,
+        "cost_saved": 691.06,
+        "cost_saved_percent": 99.69
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.94,
+      "productivity_gain_percent": 99.67
+    },
+    {
+      "incident_number": "INC-2026-00076",
+      "time": {
+        "manual_time_minutes": 482.4,
+        "ai_time_minutes": 2.3,
+        "time_saved_minutes": 480.1,
+        "time_saved_percent": 99.52
+      },
+      "cost": {
+        "manual_cost": 513.07,
+        "ai_cost": 2.5371,
+        "cost_saved": 510.53,
+        "cost_saved_percent": 99.51
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.0,
+      "productivity_gain_percent": 99.52
+    },
+    {
+      "incident_number": "INC-2026-00077",
+      "time": {
+        "manual_time_minutes": 506.4,
+        "ai_time_minutes": 2.35,
+        "time_saved_minutes": 504.05,
+        "time_saved_percent": 99.54
+      },
+      "cost": {
+        "manual_cost": 525.0,
+        "ai_cost": 2.5925,
+        "cost_saved": 522.41,
+        "cost_saved_percent": 99.51
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.4,
+      "productivity_gain_percent": 99.54
+    },
+    {
+      "incident_number": "INC-2026-00078",
+      "time": {
+        "manual_time_minutes": 575.4,
+        "ai_time_minutes": 2.06,
+        "time_saved_minutes": 573.34,
+        "time_saved_percent": 99.64
+      },
+      "cost": {
+        "manual_cost": 629.25,
+        "ai_cost": 2.2724,
+        "cost_saved": 626.98,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.56,
+      "productivity_gain_percent": 99.64
+    },
+    {
+      "incident_number": "INC-2026-00079",
+      "time": {
+        "manual_time_minutes": 525.0,
+        "ai_time_minutes": 2.24,
+        "time_saved_minutes": 522.76,
+        "time_saved_percent": 99.57
+      },
+      "cost": {
+        "manual_cost": 599.33,
+        "ai_cost": 2.472,
+        "cost_saved": 596.86,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.71,
+      "productivity_gain_percent": 99.57
+    },
+    {
+      "incident_number": "INC-2026-00080",
+      "time": {
+        "manual_time_minutes": 634.2,
+        "ai_time_minutes": 2.1,
+        "time_saved_minutes": 632.1,
+        "time_saved_percent": 99.67
+      },
+      "cost": {
+        "manual_cost": 711.09,
+        "ai_cost": 2.3241,
+        "cost_saved": 708.77,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.54,
+      "productivity_gain_percent": 99.67
+    },
+    {
+      "incident_number": "INC-2026-00081",
+      "time": {
+        "manual_time_minutes": 516.0,
+        "ai_time_minutes": 2.5,
+        "time_saved_minutes": 513.5,
+        "time_saved_percent": 99.52
+      },
+      "cost": {
+        "manual_cost": 557.24,
+        "ai_cost": 2.7563,
+        "cost_saved": 554.48,
+        "cost_saved_percent": 99.51
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.56,
+      "productivity_gain_percent": 99.52
+    },
+    {
+      "incident_number": "INC-2026-00082",
+      "time": {
+        "manual_time_minutes": 534.0,
+        "ai_time_minutes": 1.99,
+        "time_saved_minutes": 532.01,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 569.39,
+        "ai_cost": 2.194,
+        "cost_saved": 567.2,
+        "cost_saved_percent": 99.61
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.87,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00083",
+      "time": {
+        "manual_time_minutes": 513.0,
+        "ai_time_minutes": 2.31,
+        "time_saved_minutes": 510.69,
+        "time_saved_percent": 99.55
+      },
+      "cost": {
+        "manual_cost": 575.59,
+        "ai_cost": 2.5463,
+        "cost_saved": 573.04,
+        "cost_saved_percent": 99.56
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.51,
+      "productivity_gain_percent": 99.55
+    },
+    {
+      "incident_number": "INC-2026-00084",
+      "time": {
+        "manual_time_minutes": 538.2,
+        "ai_time_minutes": 2.08,
+        "time_saved_minutes": 536.12,
+        "time_saved_percent": 99.61
+      },
+      "cost": {
+        "manual_cost": 590.9,
+        "ai_cost": 2.2956,
+        "cost_saved": 588.6,
+        "cost_saved_percent": 99.61
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.94,
+      "productivity_gain_percent": 99.61
+    },
+    {
+      "incident_number": "INC-2026-00085",
+      "time": {
+        "manual_time_minutes": 561.0,
+        "ai_time_minutes": 2.26,
+        "time_saved_minutes": 558.74,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 607.72,
+        "ai_cost": 2.4954,
+        "cost_saved": 605.22,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.31,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00086",
+      "time": {
+        "manual_time_minutes": 547.2,
+        "ai_time_minutes": 1.96,
+        "time_saved_minutes": 545.24,
+        "time_saved_percent": 99.64
+      },
+      "cost": {
+        "manual_cost": 583.81,
+        "ai_cost": 2.1677,
+        "cost_saved": 581.64,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.09,
+      "productivity_gain_percent": 99.64
+    },
+    {
+      "incident_number": "INC-2026-00087",
+      "time": {
+        "manual_time_minutes": 504.0,
+        "ai_time_minutes": 2.09,
+        "time_saved_minutes": 501.91,
+        "time_saved_percent": 99.59
+      },
+      "cost": {
+        "manual_cost": 569.84,
+        "ai_cost": 2.3081,
+        "cost_saved": 567.53,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.37,
+      "productivity_gain_percent": 99.59
+    },
+    {
+      "incident_number": "INC-2026-00088",
+      "time": {
+        "manual_time_minutes": 598.8,
+        "ai_time_minutes": 2.18,
+        "time_saved_minutes": 596.62,
+        "time_saved_percent": 99.64
+      },
+      "cost": {
+        "manual_cost": 662.07,
+        "ai_cost": 2.4041,
+        "cost_saved": 659.67,
+        "cost_saved_percent": 99.64
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.94,
+      "productivity_gain_percent": 99.64
+    },
+    {
+      "incident_number": "INC-2026-00089",
+      "time": {
+        "manual_time_minutes": 576.6,
+        "ai_time_minutes": 2.23,
+        "time_saved_minutes": 574.37,
+        "time_saved_percent": 99.61
+      },
+      "cost": {
+        "manual_cost": 614.26,
+        "ai_cost": 2.4613,
+        "cost_saved": 611.8,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.57,
+      "productivity_gain_percent": 99.61
+    },
+    {
+      "incident_number": "INC-2026-00090",
+      "time": {
+        "manual_time_minutes": 544.8,
+        "ai_time_minutes": 1.97,
+        "time_saved_minutes": 542.83,
+        "time_saved_percent": 99.64
+      },
+      "cost": {
+        "manual_cost": 597.56,
+        "ai_cost": 2.1817,
+        "cost_saved": 595.38,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.05,
+      "productivity_gain_percent": 99.64
+    },
+    {
+      "incident_number": "INC-2026-00091",
+      "time": {
+        "manual_time_minutes": 471.0,
+        "ai_time_minutes": 2.0,
+        "time_saved_minutes": 469.0,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 504.05,
+        "ai_cost": 2.2176,
+        "cost_saved": 501.83,
+        "cost_saved_percent": 99.56
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 7.82,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00092",
+      "time": {
+        "manual_time_minutes": 577.2,
+        "ai_time_minutes": 2.21,
+        "time_saved_minutes": 574.99,
+        "time_saved_percent": 99.62
+      },
+      "cost": {
+        "manual_cost": 625.33,
+        "ai_cost": 2.4397,
+        "cost_saved": 622.89,
+        "cost_saved_percent": 99.61
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.58,
+      "productivity_gain_percent": 99.62
+    },
+    {
+      "incident_number": "INC-2026-00093",
+      "time": {
+        "manual_time_minutes": 528.6,
+        "ai_time_minutes": 2.12,
+        "time_saved_minutes": 526.48,
+        "time_saved_percent": 99.6
+      },
+      "cost": {
+        "manual_cost": 584.05,
+        "ai_cost": 2.3389,
+        "cost_saved": 581.71,
+        "cost_saved_percent": 99.6
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.77,
+      "productivity_gain_percent": 99.6
+    },
+    {
+      "incident_number": "INC-2026-00094",
+      "time": {
+        "manual_time_minutes": 490.8,
+        "ai_time_minutes": 2.27,
+        "time_saved_minutes": 488.53,
+        "time_saved_percent": 99.54
+      },
+      "cost": {
+        "manual_cost": 555.6,
+        "ai_cost": 2.5008,
+        "cost_saved": 553.1,
+        "cost_saved_percent": 99.55
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.14,
+      "productivity_gain_percent": 99.54
+    },
+    {
+      "incident_number": "INC-2026-00095",
+      "time": {
+        "manual_time_minutes": 631.2,
+        "ai_time_minutes": 2.16,
+        "time_saved_minutes": 629.04,
+        "time_saved_percent": 99.66
+      },
+      "cost": {
+        "manual_cost": 706.1,
+        "ai_cost": 2.3894,
+        "cost_saved": 703.71,
+        "cost_saved_percent": 99.66
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 10.48,
+      "productivity_gain_percent": 99.66
+    },
+    {
+      "incident_number": "INC-2026-00096",
+      "time": {
+        "manual_time_minutes": 518.4,
+        "ai_time_minutes": 2.1,
+        "time_saved_minutes": 516.3,
+        "time_saved_percent": 99.59
+      },
+      "cost": {
+        "manual_cost": 565.17,
+        "ai_cost": 2.3194,
+        "cost_saved": 562.85,
+        "cost_saved_percent": 99.59
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.6,
+      "productivity_gain_percent": 99.59
+    },
+    {
+      "incident_number": "INC-2026-00097",
+      "time": {
+        "manual_time_minutes": 541.8,
+        "ai_time_minutes": 2.0,
+        "time_saved_minutes": 539.8,
+        "time_saved_percent": 99.63
+      },
+      "cost": {
+        "manual_cost": 595.28,
+        "ai_cost": 2.2117,
+        "cost_saved": 593.07,
+        "cost_saved_percent": 99.63
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.0,
+      "productivity_gain_percent": 99.63
+    },
+    {
+      "incident_number": "INC-2026-00098",
+      "time": {
+        "manual_time_minutes": 548.4,
+        "ai_time_minutes": 2.28,
+        "time_saved_minutes": 546.12,
+        "time_saved_percent": 99.58
+      },
+      "cost": {
+        "manual_cost": 567.3,
+        "ai_cost": 2.5119,
+        "cost_saved": 564.79,
+        "cost_saved_percent": 99.56
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.1,
+      "productivity_gain_percent": 99.58
+    },
+    {
+      "incident_number": "INC-2026-00099",
+      "time": {
+        "manual_time_minutes": 507.0,
+        "ai_time_minutes": 1.65,
+        "time_saved_minutes": 505.35,
+        "time_saved_percent": 99.67
+      },
+      "cost": {
+        "manual_cost": 560.95,
+        "ai_cost": 1.8266,
+        "cost_saved": 559.12,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 8.42,
+      "productivity_gain_percent": 99.67
+    },
+    {
+      "incident_number": "INC-2026-00100",
+      "time": {
+        "manual_time_minutes": 552.6,
+        "ai_time_minutes": 1.9,
+        "time_saved_minutes": 550.7,
+        "time_saved_percent": 99.66
+      },
+      "cost": {
+        "manual_cost": 628.52,
+        "ai_cost": 2.0996,
+        "cost_saved": 626.42,
+        "cost_saved_percent": 99.67
+      },
+      "resource": {
+        "manual_headcount": 7,
+        "ai_headcount": 1,
+        "headcount_reduction": 6,
+        "headcount_reduction_percent": 85.71
+      },
+      "quality": {
+        "manual_false_leads": 0,
+        "ai_false_leads": 0,
+        "false_leads_reduced": 0,
+        "manual_confidence": 0.95,
+        "ai_confidence": 0.96,
+        "confidence_improvement": 0.01
+      },
+      "manual_steps": 11,
+      "ai_steps": 8,
+      "capacity_released_hours": 9.18,
+      "productivity_gain_percent": 99.66
+    }
+  ],
+  "summary": {
+    "incidents_analyzed": 100,
+    "average_manual_time_minutes": 542.36,
+    "average_ai_time_minutes": 2.17,
+    "average_time_saved_minutes": 540.2,
+    "average_time_saved_percent": 99.6,
+    "average_manual_cost": 602.57,
+    "average_ai_cost": 2.3911,
+    "average_cost_saved": 600.18,
+    "average_cost_saved_percent": 99.6,
+    "capacity_released_hours": 900.31,
+    "annual_roi": {
+      "annual_manual_cost": 3012874.0,
+      "annual_ai_operational_cost": 11955.7,
+      "annual_platform_cost": 18000,
+      "implementation_cost": 25000,
+      "total_ai_cost": 54955.7,
+      "annual_savings": 2957918.3,
+      "roi_percent": 5382.37
+    }
+  }
+}

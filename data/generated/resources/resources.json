@@ -1,0 +1,5015 @@
+[
+  {
+    "resource_id": "RES-24904",
+    "incident_number": "INC-2026-00001",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.57,
+    "cost": 306.35
+  },
+  {
+    "resource_id": "RES-18346",
+    "incident_number": "INC-2026-00001",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.94,
+    "cost": 65.8
+  },
+  {
+    "resource_id": "RES-45666",
+    "incident_number": "INC-2026-00001",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.24,
+    "cost": 106.0
+  },
+  {
+    "resource_id": "RES-81319",
+    "incident_number": "INC-2026-00001",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.31,
+    "cost": 182.75
+  },
+  {
+    "resource_id": "RES-78935",
+    "incident_number": "INC-2026-00001",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.02,
+    "cost": 120.8
+  },
+  {
+    "resource_id": "RES-81785",
+    "incident_number": "INC-2026-00001",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.9,
+    "cost": 63.0
+  },
+  {
+    "resource_id": "RES-49905",
+    "incident_number": "INC-2026-00002",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.5,
+    "cost": 97.5
+  },
+  {
+    "resource_id": "RES-19517",
+    "incident_number": "INC-2026-00002",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.66,
+    "cost": 46.2
+  },
+  {
+    "resource_id": "RES-16227",
+    "incident_number": "INC-2026-00002",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.93,
+    "cost": 345.1
+  },
+  {
+    "resource_id": "RES-80087",
+    "incident_number": "INC-2026-00002",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.05,
+    "cost": 202.0
+  },
+  {
+    "resource_id": "RES-26140",
+    "incident_number": "INC-2026-00002",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.93,
+    "cost": 314.4
+  },
+  {
+    "resource_id": "RES-48775",
+    "incident_number": "INC-2026-00003",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.7,
+    "cost": 119.0
+  },
+  {
+    "resource_id": "RES-96425",
+    "incident_number": "INC-2026-00003",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.04,
+    "cost": 112.2
+  },
+  {
+    "resource_id": "RES-62911",
+    "incident_number": "INC-2026-00003",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.37,
+    "cost": 165.9
+  },
+  {
+    "resource_id": "RES-52970",
+    "incident_number": "INC-2026-00003",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.46,
+    "cost": 159.9
+  },
+  {
+    "resource_id": "RES-22945",
+    "incident_number": "INC-2026-00004",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.23,
+    "cost": 49.2
+  },
+  {
+    "resource_id": "RES-31563",
+    "incident_number": "INC-2026-00004",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.37,
+    "cost": 165.9
+  },
+  {
+    "resource_id": "RES-69904",
+    "incident_number": "INC-2026-00004",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.78,
+    "cost": 42.9
+  },
+  {
+    "resource_id": "RES-68804",
+    "incident_number": "INC-2026-00005",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.31,
+    "cost": 504.8
+  },
+  {
+    "resource_id": "RES-91138",
+    "incident_number": "INC-2026-00005",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.92,
+    "cost": 276.8
+  },
+  {
+    "resource_id": "RES-99788",
+    "incident_number": "INC-2026-00005",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.95,
+    "cost": 278.0
+  },
+  {
+    "resource_id": "RES-82961",
+    "incident_number": "INC-2026-00005",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.75,
+    "cost": 675.0
+  },
+  {
+    "resource_id": "RES-44388",
+    "incident_number": "INC-2026-00005",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.33,
+    "cost": 128.15
+  },
+  {
+    "resource_id": "RES-19317",
+    "incident_number": "INC-2026-00006",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.39,
+    "cost": 167.3
+  },
+  {
+    "resource_id": "RES-83175",
+    "incident_number": "INC-2026-00006",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.89,
+    "cost": 342.3
+  },
+  {
+    "resource_id": "RES-58804",
+    "incident_number": "INC-2026-00006",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.47,
+    "cost": 147.0
+  },
+  {
+    "resource_id": "RES-65500",
+    "incident_number": "INC-2026-00006",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.84,
+    "cost": 321.2
+  },
+  {
+    "resource_id": "RES-59245",
+    "incident_number": "INC-2026-00006",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.28,
+    "cost": 57.0
+  },
+  {
+    "resource_id": "RES-95885",
+    "incident_number": "INC-2026-00006",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.71,
+    "cost": 149.05
+  },
+  {
+    "resource_id": "RES-61204",
+    "incident_number": "INC-2026-00006",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.15,
+    "cost": 86.0
+  },
+  {
+    "resource_id": "RES-42474",
+    "incident_number": "INC-2026-00006",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.18,
+    "cost": 414.4
+  },
+  {
+    "resource_id": "RES-24982",
+    "incident_number": "INC-2026-00007",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.87,
+    "cost": 446.55
+  },
+  {
+    "resource_id": "RES-99118",
+    "incident_number": "INC-2026-00007",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.24,
+    "cost": 86.8
+  },
+  {
+    "resource_id": "RES-34598",
+    "incident_number": "INC-2026-00007",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.04,
+    "cost": 101.0
+  },
+  {
+    "resource_id": "RES-49883",
+    "incident_number": "INC-2026-00007",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.27,
+    "cost": 124.85
+  },
+  {
+    "resource_id": "RES-63061",
+    "incident_number": "INC-2026-00007",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 0.89,
+    "cost": 71.2
+  },
+  {
+    "resource_id": "RES-44154",
+    "incident_number": "INC-2026-00008",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.95,
+    "cost": 198.0
+  },
+  {
+    "resource_id": "RES-85888",
+    "incident_number": "INC-2026-00008",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.04,
+    "cost": 26.0
+  },
+  {
+    "resource_id": "RES-67698",
+    "incident_number": "INC-2026-00008",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.67,
+    "cost": 306.8
+  },
+  {
+    "resource_id": "RES-31356",
+    "incident_number": "INC-2026-00008",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.18,
+    "cost": 284.9
+  },
+  {
+    "resource_id": "RES-17917",
+    "incident_number": "INC-2026-00009",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.86,
+    "cost": 130.2
+  },
+  {
+    "resource_id": "RES-81834",
+    "incident_number": "INC-2026-00009",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.82,
+    "cost": 267.4
+  },
+  {
+    "resource_id": "RES-35563",
+    "incident_number": "INC-2026-00009",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.07,
+    "cost": 176.75
+  },
+  {
+    "resource_id": "RES-75293",
+    "incident_number": "INC-2026-00009",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.14,
+    "cost": 149.8
+  },
+  {
+    "resource_id": "RES-36545",
+    "incident_number": "INC-2026-00009",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.58,
+    "cost": 358.0
+  },
+  {
+    "resource_id": "RES-29063",
+    "incident_number": "INC-2026-00009",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.87,
+    "cost": 587.0
+  },
+  {
+    "resource_id": "RES-56341",
+    "incident_number": "INC-2026-00009",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.26,
+    "cost": 508.2
+  },
+  {
+    "resource_id": "RES-16280",
+    "incident_number": "INC-2026-00010",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.02,
+    "cost": 200.8
+  },
+  {
+    "resource_id": "RES-92160",
+    "incident_number": "INC-2026-00010",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.66,
+    "cost": 311.3
+  },
+  {
+    "resource_id": "RES-92858",
+    "incident_number": "INC-2026-00010",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.65,
+    "cost": 265.0
+  },
+  {
+    "resource_id": "RES-41495",
+    "incident_number": "INC-2026-00010",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 3.37,
+    "cost": 219.05
+  },
+  {
+    "resource_id": "RES-97378",
+    "incident_number": "INC-2026-00010",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.37,
+    "cost": 174.8
+  },
+  {
+    "resource_id": "RES-23398",
+    "incident_number": "INC-2026-00010",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.74,
+    "cost": 379.2
+  },
+  {
+    "resource_id": "RES-40410",
+    "incident_number": "INC-2026-00010",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.72,
+    "cost": 217.6
+  },
+  {
+    "resource_id": "RES-53291",
+    "incident_number": "INC-2026-00011",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.36,
+    "cost": 349.8
+  },
+  {
+    "resource_id": "RES-29520",
+    "incident_number": "INC-2026-00011",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.89,
+    "cost": 202.3
+  },
+  {
+    "resource_id": "RES-39365",
+    "incident_number": "INC-2026-00011",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.13,
+    "cost": 165.2
+  },
+  {
+    "resource_id": "RES-74544",
+    "incident_number": "INC-2026-00011",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.57,
+    "cost": 249.9
+  },
+  {
+    "resource_id": "RES-53548",
+    "incident_number": "INC-2026-00011",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.56,
+    "cost": 364.8
+  },
+  {
+    "resource_id": "RES-10976",
+    "incident_number": "INC-2026-00011",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.4,
+    "cost": 432.0
+  },
+  {
+    "resource_id": "RES-42236",
+    "incident_number": "INC-2026-00011",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.32,
+    "cost": 332.0
+  },
+  {
+    "resource_id": "RES-93206",
+    "incident_number": "INC-2026-00012",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.23,
+    "cost": 287.65
+  },
+  {
+    "resource_id": "RES-28239",
+    "incident_number": "INC-2026-00012",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.53,
+    "cost": 442.4
+  },
+  {
+    "resource_id": "RES-54415",
+    "incident_number": "INC-2026-00012",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.71,
+    "cost": 771.0
+  },
+  {
+    "resource_id": "RES-42420",
+    "incident_number": "INC-2026-00012",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.34,
+    "cost": 293.6
+  },
+  {
+    "resource_id": "RES-53883",
+    "incident_number": "INC-2026-00012",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.2,
+    "cost": 88.0
+  },
+  {
+    "resource_id": "RES-50371",
+    "incident_number": "INC-2026-00012",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.41,
+    "cost": 141.0
+  },
+  {
+    "resource_id": "RES-87253",
+    "incident_number": "INC-2026-00013",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.7,
+    "cost": 370.5
+  },
+  {
+    "resource_id": "RES-20134",
+    "incident_number": "INC-2026-00013",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 4.63,
+    "cost": 300.95
+  },
+  {
+    "resource_id": "RES-38244",
+    "incident_number": "INC-2026-00013",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.03,
+    "cost": 100.75
+  },
+  {
+    "resource_id": "RES-15051",
+    "incident_number": "INC-2026-00013",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.35,
+    "cost": 164.5
+  },
+  {
+    "resource_id": "RES-73868",
+    "incident_number": "INC-2026-00013",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.73,
+    "cost": 191.1
+  },
+  {
+    "resource_id": "RES-30529",
+    "incident_number": "INC-2026-00013",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.0,
+    "cost": 160.0
+  },
+  {
+    "resource_id": "RES-32649",
+    "incident_number": "INC-2026-00013",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.64,
+    "cost": 451.2
+  },
+  {
+    "resource_id": "RES-97377",
+    "incident_number": "INC-2026-00013",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.23,
+    "cost": 436.1
+  },
+  {
+    "resource_id": "RES-56353",
+    "incident_number": "INC-2026-00014",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.79,
+    "cost": 479.0
+  },
+  {
+    "resource_id": "RES-78224",
+    "incident_number": "INC-2026-00014",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.56,
+    "cost": 164.0
+  },
+  {
+    "resource_id": "RES-90703",
+    "incident_number": "INC-2026-00014",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.44,
+    "cost": 100.8
+  },
+  {
+    "resource_id": "RES-37228",
+    "incident_number": "INC-2026-00014",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.87,
+    "cost": 149.6
+  },
+  {
+    "resource_id": "RES-53594",
+    "incident_number": "INC-2026-00014",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 0.59,
+    "cost": 38.35
+  },
+  {
+    "resource_id": "RES-42367",
+    "incident_number": "INC-2026-00014",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.66,
+    "cost": 372.8
+  },
+  {
+    "resource_id": "RES-61715",
+    "incident_number": "INC-2026-00014",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.22,
+    "cost": 469.3
+  },
+  {
+    "resource_id": "RES-47599",
+    "incident_number": "INC-2026-00015",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.86,
+    "cost": 121.5
+  },
+  {
+    "resource_id": "RES-75574",
+    "incident_number": "INC-2026-00015",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.86,
+    "cost": 185.9
+  },
+  {
+    "resource_id": "RES-26625",
+    "incident_number": "INC-2026-00015",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.8,
+    "cost": 20.0
+  },
+  {
+    "resource_id": "RES-70459",
+    "incident_number": "INC-2026-00015",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.94,
+    "cost": 77.6
+  },
+  {
+    "resource_id": "RES-67090",
+    "incident_number": "INC-2026-00015",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.53,
+    "cost": 177.1
+  },
+  {
+    "resource_id": "RES-73054",
+    "incident_number": "INC-2026-00015",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.04,
+    "cost": 404.0
+  },
+  {
+    "resource_id": "RES-21056",
+    "incident_number": "INC-2026-00015",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.14,
+    "cost": 251.2
+  },
+  {
+    "resource_id": "RES-28123",
+    "incident_number": "INC-2026-00015",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.5,
+    "cost": 162.5
+  },
+  {
+    "resource_id": "RES-91622",
+    "incident_number": "INC-2026-00016",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.06,
+    "cost": 282.4
+  },
+  {
+    "resource_id": "RES-56788",
+    "incident_number": "INC-2026-00016",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.7,
+    "cost": 188.0
+  },
+  {
+    "resource_id": "RES-12153",
+    "incident_number": "INC-2026-00016",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.2,
+    "cost": 248.0
+  },
+  {
+    "resource_id": "RES-81495",
+    "incident_number": "INC-2026-00016",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.99,
+    "cost": 199.75
+  },
+  {
+    "resource_id": "RES-54186",
+    "incident_number": "INC-2026-00017",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.26,
+    "cost": 180.8
+  },
+  {
+    "resource_id": "RES-83952",
+    "incident_number": "INC-2026-00017",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.5,
+    "cost": 250.0
+  },
+  {
+    "resource_id": "RES-76507",
+    "incident_number": "INC-2026-00017",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.3,
+    "cost": 401.5
+  },
+  {
+    "resource_id": "RES-24140",
+    "incident_number": "INC-2026-00017",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.41,
+    "cost": 296.4
+  },
+  {
+    "resource_id": "RES-43673",
+    "incident_number": "INC-2026-00017",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.9,
+    "cost": 390.0
+  },
+  {
+    "resource_id": "RES-76587",
+    "incident_number": "INC-2026-00018",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.08,
+    "cost": 166.4
+  },
+  {
+    "resource_id": "RES-69398",
+    "incident_number": "INC-2026-00018",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.72,
+    "cost": 260.4
+  },
+  {
+    "resource_id": "RES-65943",
+    "incident_number": "INC-2026-00018",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.06,
+    "cost": 706.0
+  },
+  {
+    "resource_id": "RES-95141",
+    "incident_number": "INC-2026-00018",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.96,
+    "cost": 52.8
+  },
+  {
+    "resource_id": "RES-75359",
+    "incident_number": "INC-2026-00018",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.55,
+    "cost": 284.0
+  },
+  {
+    "resource_id": "RES-17977",
+    "incident_number": "INC-2026-00019",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.7,
+    "cost": 68.0
+  },
+  {
+    "resource_id": "RES-72731",
+    "incident_number": "INC-2026-00019",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 0.56,
+    "cost": 44.8
+  },
+  {
+    "resource_id": "RES-86593",
+    "incident_number": "INC-2026-00019",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.38,
+    "cost": 590.4
+  },
+  {
+    "resource_id": "RES-42773",
+    "incident_number": "INC-2026-00019",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.42,
+    "cost": 176.8
+  },
+  {
+    "resource_id": "RES-58947",
+    "incident_number": "INC-2026-00019",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.75,
+    "cost": 540.0
+  },
+  {
+    "resource_id": "RES-49273",
+    "incident_number": "INC-2026-00019",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.68,
+    "cost": 568.0
+  },
+  {
+    "resource_id": "RES-56877",
+    "incident_number": "INC-2026-00019",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.97,
+    "cost": 417.9
+  },
+  {
+    "resource_id": "RES-87811",
+    "incident_number": "INC-2026-00020",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.28,
+    "cost": 251.2
+  },
+  {
+    "resource_id": "RES-66446",
+    "incident_number": "INC-2026-00020",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.33,
+    "cost": 183.25
+  },
+  {
+    "resource_id": "RES-37497",
+    "incident_number": "INC-2026-00020",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.84,
+    "cost": 46.2
+  },
+  {
+    "resource_id": "RES-55301",
+    "incident_number": "INC-2026-00021",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.88,
+    "cost": 275.2
+  },
+  {
+    "resource_id": "RES-36662",
+    "incident_number": "INC-2026-00021",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.0,
+    "cost": 490.0
+  },
+  {
+    "resource_id": "RES-84007",
+    "incident_number": "INC-2026-00021",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.26,
+    "cost": 580.8
+  },
+  {
+    "resource_id": "RES-48144",
+    "incident_number": "INC-2026-00022",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 5.11,
+    "cost": 127.75
+  },
+  {
+    "resource_id": "RES-15398",
+    "incident_number": "INC-2026-00022",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.8,
+    "cost": 464.0
+  },
+  {
+    "resource_id": "RES-91684",
+    "incident_number": "INC-2026-00022",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.56,
+    "cost": 102.4
+  },
+  {
+    "resource_id": "RES-31101",
+    "incident_number": "INC-2026-00022",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.84,
+    "cost": 684.0
+  },
+  {
+    "resource_id": "RES-61154",
+    "incident_number": "INC-2026-00022",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.11,
+    "cost": 217.7
+  },
+  {
+    "resource_id": "RES-35544",
+    "incident_number": "INC-2026-00022",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.27,
+    "cost": 69.85
+  },
+  {
+    "resource_id": "RES-92412",
+    "incident_number": "INC-2026-00022",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.2,
+    "cost": 403.0
+  },
+  {
+    "resource_id": "RES-86733",
+    "incident_number": "INC-2026-00023",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.05,
+    "cost": 423.5
+  },
+  {
+    "resource_id": "RES-68712",
+    "incident_number": "INC-2026-00023",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.02,
+    "cost": 175.5
+  },
+  {
+    "resource_id": "RES-55813",
+    "incident_number": "INC-2026-00023",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 0.84,
+    "cost": 67.2
+  },
+  {
+    "resource_id": "RES-24844",
+    "incident_number": "INC-2026-00023",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.8,
+    "cost": 406.0
+  },
+  {
+    "resource_id": "RES-71269",
+    "incident_number": "INC-2026-00023",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.52,
+    "cost": 252.0
+  },
+  {
+    "resource_id": "RES-66325",
+    "incident_number": "INC-2026-00023",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.69,
+    "cost": 167.25
+  },
+  {
+    "resource_id": "RES-31125",
+    "incident_number": "INC-2026-00023",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.29,
+    "cost": 182.25
+  },
+  {
+    "resource_id": "RES-90738",
+    "incident_number": "INC-2026-00024",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.57,
+    "cost": 302.8
+  },
+  {
+    "resource_id": "RES-15514",
+    "incident_number": "INC-2026-00024",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.43,
+    "cost": 114.4
+  },
+  {
+    "resource_id": "RES-80400",
+    "incident_number": "INC-2026-00024",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.57,
+    "cost": 164.25
+  },
+  {
+    "resource_id": "RES-45056",
+    "incident_number": "INC-2026-00024",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.47,
+    "cost": 517.6
+  },
+  {
+    "resource_id": "RES-19016",
+    "incident_number": "INC-2026-00024",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.61,
+    "cost": 104.65
+  },
+  {
+    "resource_id": "RES-47696",
+    "incident_number": "INC-2026-00024",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.09,
+    "cost": 487.2
+  },
+  {
+    "resource_id": "RES-51969",
+    "incident_number": "INC-2026-00024",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.75,
+    "cost": 168.75
+  },
+  {
+    "resource_id": "RES-72863",
+    "incident_number": "INC-2026-00025",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.05,
+    "cost": 493.5
+  },
+  {
+    "resource_id": "RES-74695",
+    "incident_number": "INC-2026-00025",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.15,
+    "cost": 139.75
+  },
+  {
+    "resource_id": "RES-41433",
+    "incident_number": "INC-2026-00025",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.83,
+    "cost": 58.1
+  },
+  {
+    "resource_id": "RES-35724",
+    "incident_number": "INC-2026-00025",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.19,
+    "cost": 395.45
+  },
+  {
+    "resource_id": "RES-55055",
+    "incident_number": "INC-2026-00026",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.88,
+    "cost": 235.2
+  },
+  {
+    "resource_id": "RES-57276",
+    "incident_number": "INC-2026-00026",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.62,
+    "cost": 209.6
+  },
+  {
+    "resource_id": "RES-36015",
+    "incident_number": "INC-2026-00026",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.19,
+    "cost": 167.6
+  },
+  {
+    "resource_id": "RES-61959",
+    "incident_number": "INC-2026-00026",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.79,
+    "cost": 191.6
+  },
+  {
+    "resource_id": "RES-57597",
+    "incident_number": "INC-2026-00026",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.26,
+    "cost": 341.9
+  },
+  {
+    "resource_id": "RES-44631",
+    "incident_number": "INC-2026-00027",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.47,
+    "cost": 355.85
+  },
+  {
+    "resource_id": "RES-49970",
+    "incident_number": "INC-2026-00027",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.18,
+    "cost": 362.6
+  },
+  {
+    "resource_id": "RES-95819",
+    "incident_number": "INC-2026-00027",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 4.98,
+    "cost": 273.9
+  },
+  {
+    "resource_id": "RES-11513",
+    "incident_number": "INC-2026-00027",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 0.54,
+    "cost": 35.1
+  },
+  {
+    "resource_id": "RES-10299",
+    "incident_number": "INC-2026-00027",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.9,
+    "cost": 22.5
+  },
+  {
+    "resource_id": "RES-60382",
+    "incident_number": "INC-2026-00028",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.06,
+    "cost": 706.0
+  },
+  {
+    "resource_id": "RES-44862",
+    "incident_number": "INC-2026-00028",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.95,
+    "cost": 173.75
+  },
+  {
+    "resource_id": "RES-12501",
+    "incident_number": "INC-2026-00028",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.05,
+    "cost": 458.25
+  },
+  {
+    "resource_id": "RES-47568",
+    "incident_number": "INC-2026-00029",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.51,
+    "cost": 358.15
+  },
+  {
+    "resource_id": "RES-28108",
+    "incident_number": "INC-2026-00029",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.15,
+    "cost": 334.75
+  },
+  {
+    "resource_id": "RES-59157",
+    "incident_number": "INC-2026-00029",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.5,
+    "cost": 302.5
+  },
+  {
+    "resource_id": "RES-79417",
+    "incident_number": "INC-2026-00029",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.69,
+    "cost": 367.95
+  },
+  {
+    "resource_id": "RES-45212",
+    "incident_number": "INC-2026-00030",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.45,
+    "cost": 299.75
+  },
+  {
+    "resource_id": "RES-48799",
+    "incident_number": "INC-2026-00030",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.52,
+    "cost": 361.6
+  },
+  {
+    "resource_id": "RES-80819",
+    "incident_number": "INC-2026-00030",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.14,
+    "cost": 114.0
+  },
+  {
+    "resource_id": "RES-61939",
+    "incident_number": "INC-2026-00030",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.85,
+    "cost": 185.25
+  },
+  {
+    "resource_id": "RES-52815",
+    "incident_number": "INC-2026-00031",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.56,
+    "cost": 89.0
+  },
+  {
+    "resource_id": "RES-62437",
+    "incident_number": "INC-2026-00031",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.72,
+    "cost": 501.8
+  },
+  {
+    "resource_id": "RES-15637",
+    "incident_number": "INC-2026-00031",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.47,
+    "cost": 357.6
+  },
+  {
+    "resource_id": "RES-56476",
+    "incident_number": "INC-2026-00031",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.17,
+    "cost": 517.0
+  },
+  {
+    "resource_id": "RES-91075",
+    "incident_number": "INC-2026-00031",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.0,
+    "cost": 400.0
+  },
+  {
+    "resource_id": "RES-43943",
+    "incident_number": "INC-2026-00031",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.79,
+    "cost": 19.75
+  },
+  {
+    "resource_id": "RES-72422",
+    "incident_number": "INC-2026-00031",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.57,
+    "cost": 39.25
+  },
+  {
+    "resource_id": "RES-16327",
+    "incident_number": "INC-2026-00032",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.93,
+    "cost": 117.2
+  },
+  {
+    "resource_id": "RES-67129",
+    "incident_number": "INC-2026-00032",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.62,
+    "cost": 462.0
+  },
+  {
+    "resource_id": "RES-30128",
+    "incident_number": "INC-2026-00032",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 3.46,
+    "cost": 224.9
+  },
+  {
+    "resource_id": "RES-25216",
+    "incident_number": "INC-2026-00032",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.5,
+    "cost": 350.0
+  },
+  {
+    "resource_id": "RES-55809",
+    "incident_number": "INC-2026-00032",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.05,
+    "cost": 353.5
+  },
+  {
+    "resource_id": "RES-26891",
+    "incident_number": "INC-2026-00032",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.42,
+    "cost": 256.8
+  },
+  {
+    "resource_id": "RES-75108",
+    "incident_number": "INC-2026-00032",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.18,
+    "cost": 167.2
+  },
+  {
+    "resource_id": "RES-78861",
+    "incident_number": "INC-2026-00033",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.2,
+    "cost": 78.0
+  },
+  {
+    "resource_id": "RES-86940",
+    "incident_number": "INC-2026-00033",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.83,
+    "cost": 430.65
+  },
+  {
+    "resource_id": "RES-64001",
+    "incident_number": "INC-2026-00033",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.27,
+    "cost": 69.85
+  },
+  {
+    "resource_id": "RES-53818",
+    "incident_number": "INC-2026-00033",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.0,
+    "cost": 160.0
+  },
+  {
+    "resource_id": "RES-99141",
+    "incident_number": "INC-2026-00033",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.0,
+    "cost": 350.0
+  },
+  {
+    "resource_id": "RES-90959",
+    "incident_number": "INC-2026-00033",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.39,
+    "cost": 84.75
+  },
+  {
+    "resource_id": "RES-11132",
+    "incident_number": "INC-2026-00033",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.92,
+    "cost": 449.8
+  },
+  {
+    "resource_id": "RES-13751",
+    "incident_number": "INC-2026-00033",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.5,
+    "cost": 87.5
+  },
+  {
+    "resource_id": "RES-83415",
+    "incident_number": "INC-2026-00034",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 4.83,
+    "cost": 265.65
+  },
+  {
+    "resource_id": "RES-46989",
+    "incident_number": "INC-2026-00034",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.07,
+    "cost": 394.55
+  },
+  {
+    "resource_id": "RES-84928",
+    "incident_number": "INC-2026-00034",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.76,
+    "cost": 316.8
+  },
+  {
+    "resource_id": "RES-25452",
+    "incident_number": "INC-2026-00034",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.86,
+    "cost": 186.0
+  },
+  {
+    "resource_id": "RES-45843",
+    "incident_number": "INC-2026-00035",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.53,
+    "cost": 453.0
+  },
+  {
+    "resource_id": "RES-78712",
+    "incident_number": "INC-2026-00035",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.25,
+    "cost": 81.25
+  },
+  {
+    "resource_id": "RES-52334",
+    "incident_number": "INC-2026-00035",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.63,
+    "cost": 89.65
+  },
+  {
+    "resource_id": "RES-78812",
+    "incident_number": "INC-2026-00036",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 3.41,
+    "cost": 221.65
+  },
+  {
+    "resource_id": "RES-22596",
+    "incident_number": "INC-2026-00036",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 4.93,
+    "cost": 320.45
+  },
+  {
+    "resource_id": "RES-59116",
+    "incident_number": "INC-2026-00036",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.87,
+    "cost": 549.6
+  },
+  {
+    "resource_id": "RES-74267",
+    "incident_number": "INC-2026-00036",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.82,
+    "cost": 547.4
+  },
+  {
+    "resource_id": "RES-49964",
+    "incident_number": "INC-2026-00037",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.99,
+    "cost": 399.0
+  },
+  {
+    "resource_id": "RES-43803",
+    "incident_number": "INC-2026-00037",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.87,
+    "cost": 200.9
+  },
+  {
+    "resource_id": "RES-49532",
+    "incident_number": "INC-2026-00037",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.21,
+    "cost": 55.25
+  },
+  {
+    "resource_id": "RES-27962",
+    "incident_number": "INC-2026-00038",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.78,
+    "cost": 778.0
+  },
+  {
+    "resource_id": "RES-24261",
+    "incident_number": "INC-2026-00038",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.27,
+    "cost": 130.8
+  },
+  {
+    "resource_id": "RES-24996",
+    "incident_number": "INC-2026-00038",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.12,
+    "cost": 712.0
+  },
+  {
+    "resource_id": "RES-63037",
+    "incident_number": "INC-2026-00039",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.5,
+    "cost": 650.0
+  },
+  {
+    "resource_id": "RES-81134",
+    "incident_number": "INC-2026-00039",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.28,
+    "cost": 32.0
+  },
+  {
+    "resource_id": "RES-29752",
+    "incident_number": "INC-2026-00039",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.79,
+    "cost": 428.45
+  },
+  {
+    "resource_id": "RES-85871",
+    "incident_number": "INC-2026-00039",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.93,
+    "cost": 73.25
+  },
+  {
+    "resource_id": "RES-26432",
+    "incident_number": "INC-2026-00039",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 0.68,
+    "cost": 68.0
+  },
+  {
+    "resource_id": "RES-95763",
+    "incident_number": "INC-2026-00040",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.38,
+    "cost": 166.6
+  },
+  {
+    "resource_id": "RES-74046",
+    "incident_number": "INC-2026-00040",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.84,
+    "cost": 387.2
+  },
+  {
+    "resource_id": "RES-51455",
+    "incident_number": "INC-2026-00040",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.97,
+    "cost": 557.9
+  },
+  {
+    "resource_id": "RES-59117",
+    "incident_number": "INC-2026-00040",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 4.71,
+    "cost": 306.15
+  },
+  {
+    "resource_id": "RES-74458",
+    "incident_number": "INC-2026-00040",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.38,
+    "cost": 138.0
+  },
+  {
+    "resource_id": "RES-42673",
+    "incident_number": "INC-2026-00040",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.42,
+    "cost": 136.8
+  },
+  {
+    "resource_id": "RES-39137",
+    "incident_number": "INC-2026-00040",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.18,
+    "cost": 518.0
+  },
+  {
+    "resource_id": "RES-70871",
+    "incident_number": "INC-2026-00041",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 0.58,
+    "cost": 46.4
+  },
+  {
+    "resource_id": "RES-34330",
+    "incident_number": "INC-2026-00041",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.44,
+    "cost": 380.8
+  },
+  {
+    "resource_id": "RES-66272",
+    "incident_number": "INC-2026-00041",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.18,
+    "cost": 29.5
+  },
+  {
+    "resource_id": "RES-84180",
+    "incident_number": "INC-2026-00041",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 4.27,
+    "cost": 234.85
+  },
+  {
+    "resource_id": "RES-15479",
+    "incident_number": "INC-2026-00041",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 3.47,
+    "cost": 225.55
+  },
+  {
+    "resource_id": "RES-40521",
+    "incident_number": "INC-2026-00041",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.28,
+    "cost": 428.0
+  },
+  {
+    "resource_id": "RES-59668",
+    "incident_number": "INC-2026-00041",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.23,
+    "cost": 289.2
+  },
+  {
+    "resource_id": "RES-86242",
+    "incident_number": "INC-2026-00041",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.9,
+    "cost": 434.5
+  },
+  {
+    "resource_id": "RES-13854",
+    "incident_number": "INC-2026-00042",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 4.23,
+    "cost": 232.65
+  },
+  {
+    "resource_id": "RES-28789",
+    "incident_number": "INC-2026-00042",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.78,
+    "cost": 124.6
+  },
+  {
+    "resource_id": "RES-91087",
+    "incident_number": "INC-2026-00042",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.7,
+    "cost": 329.0
+  },
+  {
+    "resource_id": "RES-24982",
+    "incident_number": "INC-2026-00042",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.06,
+    "cost": 564.8
+  },
+  {
+    "resource_id": "RES-54043",
+    "incident_number": "INC-2026-00043",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.47,
+    "cost": 597.6
+  },
+  {
+    "resource_id": "RES-98713",
+    "incident_number": "INC-2026-00043",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.67,
+    "cost": 256.9
+  },
+  {
+    "resource_id": "RES-42995",
+    "incident_number": "INC-2026-00043",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.41,
+    "cost": 541.0
+  },
+  {
+    "resource_id": "RES-77306",
+    "incident_number": "INC-2026-00043",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.64,
+    "cost": 764.0
+  },
+  {
+    "resource_id": "RES-55081",
+    "incident_number": "INC-2026-00043",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.85,
+    "cost": 445.25
+  },
+  {
+    "resource_id": "RES-73612",
+    "incident_number": "INC-2026-00043",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.2,
+    "cost": 720.0
+  },
+  {
+    "resource_id": "RES-88516",
+    "incident_number": "INC-2026-00043",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.21,
+    "cost": 176.55
+  },
+  {
+    "resource_id": "RES-83320",
+    "incident_number": "INC-2026-00043",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.89,
+    "cost": 213.95
+  },
+  {
+    "resource_id": "RES-35833",
+    "incident_number": "INC-2026-00044",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.77,
+    "cost": 377.0
+  },
+  {
+    "resource_id": "RES-19407",
+    "incident_number": "INC-2026-00044",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.96,
+    "cost": 318.4
+  },
+  {
+    "resource_id": "RES-98350",
+    "incident_number": "INC-2026-00044",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.96,
+    "cost": 396.0
+  },
+  {
+    "resource_id": "RES-58688",
+    "incident_number": "INC-2026-00044",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.27,
+    "cost": 261.6
+  },
+  {
+    "resource_id": "RES-99387",
+    "incident_number": "INC-2026-00044",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.04,
+    "cost": 241.6
+  },
+  {
+    "resource_id": "RES-26709",
+    "incident_number": "INC-2026-00044",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.83,
+    "cost": 626.4
+  },
+  {
+    "resource_id": "RES-69441",
+    "incident_number": "INC-2026-00044",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.17,
+    "cost": 86.8
+  },
+  {
+    "resource_id": "RES-14537",
+    "incident_number": "INC-2026-00044",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.34,
+    "cost": 507.2
+  },
+  {
+    "resource_id": "RES-42171",
+    "incident_number": "INC-2026-00045",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.94,
+    "cost": 161.7
+  },
+  {
+    "resource_id": "RES-97918",
+    "incident_number": "INC-2026-00045",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.05,
+    "cost": 112.75
+  },
+  {
+    "resource_id": "RES-92297",
+    "incident_number": "INC-2026-00045",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.1,
+    "cost": 102.5
+  },
+  {
+    "resource_id": "RES-67816",
+    "incident_number": "INC-2026-00046",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.34,
+    "cost": 587.2
+  },
+  {
+    "resource_id": "RES-58980",
+    "incident_number": "INC-2026-00046",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.69,
+    "cost": 67.6
+  },
+  {
+    "resource_id": "RES-51941",
+    "incident_number": "INC-2026-00046",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.92,
+    "cost": 192.0
+  },
+  {
+    "resource_id": "RES-76342",
+    "incident_number": "INC-2026-00046",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.88,
+    "cost": 378.4
+  },
+  {
+    "resource_id": "RES-40084",
+    "incident_number": "INC-2026-00047",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.24,
+    "cost": 524.0
+  },
+  {
+    "resource_id": "RES-85748",
+    "incident_number": "INC-2026-00047",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.19,
+    "cost": 619.0
+  },
+  {
+    "resource_id": "RES-92516",
+    "incident_number": "INC-2026-00047",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.38,
+    "cost": 55.2
+  },
+  {
+    "resource_id": "RES-23788",
+    "incident_number": "INC-2026-00047",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 5.09,
+    "cost": 127.25
+  },
+  {
+    "resource_id": "RES-70384",
+    "incident_number": "INC-2026-00047",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.37,
+    "cost": 94.8
+  },
+  {
+    "resource_id": "RES-70931",
+    "incident_number": "INC-2026-00047",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.83,
+    "cost": 120.75
+  },
+  {
+    "resource_id": "RES-28735",
+    "incident_number": "INC-2026-00048",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.91,
+    "cost": 203.7
+  },
+  {
+    "resource_id": "RES-91013",
+    "incident_number": "INC-2026-00048",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.37,
+    "cost": 589.6
+  },
+  {
+    "resource_id": "RES-62287",
+    "incident_number": "INC-2026-00048",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.4,
+    "cost": 592.0
+  },
+  {
+    "resource_id": "RES-36708",
+    "incident_number": "INC-2026-00048",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.8,
+    "cost": 180.0
+  },
+  {
+    "resource_id": "RES-83672",
+    "incident_number": "INC-2026-00048",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 0.59,
+    "cost": 47.2
+  },
+  {
+    "resource_id": "RES-29306",
+    "incident_number": "INC-2026-00049",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.53,
+    "cost": 181.2
+  },
+  {
+    "resource_id": "RES-89702",
+    "incident_number": "INC-2026-00049",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.91,
+    "cost": 491.0
+  },
+  {
+    "resource_id": "RES-41634",
+    "incident_number": "INC-2026-00049",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.53,
+    "cost": 424.45
+  },
+  {
+    "resource_id": "RES-68193",
+    "incident_number": "INC-2026-00049",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.76,
+    "cost": 476.0
+  },
+  {
+    "resource_id": "RES-59660",
+    "incident_number": "INC-2026-00049",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.45,
+    "cost": 58.0
+  },
+  {
+    "resource_id": "RES-74046",
+    "incident_number": "INC-2026-00049",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.97,
+    "cost": 218.35
+  },
+  {
+    "resource_id": "RES-24600",
+    "incident_number": "INC-2026-00049",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.77,
+    "cost": 141.6
+  },
+  {
+    "resource_id": "RES-72857",
+    "incident_number": "INC-2026-00049",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.4,
+    "cost": 540.0
+  },
+  {
+    "resource_id": "RES-74218",
+    "incident_number": "INC-2026-00050",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.15,
+    "cost": 615.0
+  },
+  {
+    "resource_id": "RES-71255",
+    "incident_number": "INC-2026-00050",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.52,
+    "cost": 352.0
+  },
+  {
+    "resource_id": "RES-86052",
+    "incident_number": "INC-2026-00050",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.61,
+    "cost": 224.4
+  },
+  {
+    "resource_id": "RES-16909",
+    "incident_number": "INC-2026-00050",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.75,
+    "cost": 140.0
+  },
+  {
+    "resource_id": "RES-18637",
+    "incident_number": "INC-2026-00050",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.45,
+    "cost": 218.0
+  },
+  {
+    "resource_id": "RES-73830",
+    "incident_number": "INC-2026-00050",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.52,
+    "cost": 252.0
+  },
+  {
+    "resource_id": "RES-51669",
+    "incident_number": "INC-2026-00050",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.67,
+    "cost": 213.6
+  },
+  {
+    "resource_id": "RES-22435",
+    "incident_number": "INC-2026-00050",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.68,
+    "cost": 174.2
+  },
+  {
+    "resource_id": "RES-27349",
+    "incident_number": "INC-2026-00051",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.07,
+    "cost": 278.85
+  },
+  {
+    "resource_id": "RES-87784",
+    "incident_number": "INC-2026-00051",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.47,
+    "cost": 437.6
+  },
+  {
+    "resource_id": "RES-31843",
+    "incident_number": "INC-2026-00051",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 5.62,
+    "cost": 140.5
+  },
+  {
+    "resource_id": "RES-18097",
+    "incident_number": "INC-2026-00051",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.39,
+    "cost": 350.35
+  },
+  {
+    "resource_id": "RES-63034",
+    "incident_number": "INC-2026-00051",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.23,
+    "cost": 323.0
+  },
+  {
+    "resource_id": "RES-33327",
+    "incident_number": "INC-2026-00051",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.78,
+    "cost": 440.7
+  },
+  {
+    "resource_id": "RES-20113",
+    "incident_number": "INC-2026-00051",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.97,
+    "cost": 417.9
+  },
+  {
+    "resource_id": "RES-30124",
+    "incident_number": "INC-2026-00052",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.38,
+    "cost": 350.9
+  },
+  {
+    "resource_id": "RES-82267",
+    "incident_number": "INC-2026-00052",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.34,
+    "cost": 163.8
+  },
+  {
+    "resource_id": "RES-68786",
+    "incident_number": "INC-2026-00052",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.11,
+    "cost": 116.05
+  },
+  {
+    "resource_id": "RES-26848",
+    "incident_number": "INC-2026-00053",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.14,
+    "cost": 251.2
+  },
+  {
+    "resource_id": "RES-82458",
+    "incident_number": "INC-2026-00053",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.35,
+    "cost": 477.75
+  },
+  {
+    "resource_id": "RES-99068",
+    "incident_number": "INC-2026-00053",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.55,
+    "cost": 305.25
+  },
+  {
+    "resource_id": "RES-52683",
+    "incident_number": "INC-2026-00053",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.32,
+    "cost": 252.8
+  },
+  {
+    "resource_id": "RES-33420",
+    "incident_number": "INC-2026-00053",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.33,
+    "cost": 303.1
+  },
+  {
+    "resource_id": "RES-92418",
+    "incident_number": "INC-2026-00053",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.41,
+    "cost": 77.55
+  },
+  {
+    "resource_id": "RES-24823",
+    "incident_number": "INC-2026-00053",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.41,
+    "cost": 512.8
+  },
+  {
+    "resource_id": "RES-50641",
+    "incident_number": "INC-2026-00054",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.43,
+    "cost": 643.0
+  },
+  {
+    "resource_id": "RES-41452",
+    "incident_number": "INC-2026-00054",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.62,
+    "cost": 190.5
+  },
+  {
+    "resource_id": "RES-83060",
+    "incident_number": "INC-2026-00054",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.15,
+    "cost": 78.75
+  },
+  {
+    "resource_id": "RES-38870",
+    "incident_number": "INC-2026-00054",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.5,
+    "cost": 600.0
+  },
+  {
+    "resource_id": "RES-93807",
+    "incident_number": "INC-2026-00055",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.96,
+    "cost": 198.4
+  },
+  {
+    "resource_id": "RES-36433",
+    "incident_number": "INC-2026-00055",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.69,
+    "cost": 307.6
+  },
+  {
+    "resource_id": "RES-44410",
+    "incident_number": "INC-2026-00055",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.62,
+    "cost": 170.3
+  },
+  {
+    "resource_id": "RES-85617",
+    "incident_number": "INC-2026-00056",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.46,
+    "cost": 446.0
+  },
+  {
+    "resource_id": "RES-84941",
+    "incident_number": "INC-2026-00056",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 0.51,
+    "cost": 51.0
+  },
+  {
+    "resource_id": "RES-75200",
+    "incident_number": "INC-2026-00056",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 7.51,
+    "cost": 187.75
+  },
+  {
+    "resource_id": "RES-23461",
+    "incident_number": "INC-2026-00056",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.67,
+    "cost": 106.8
+  },
+  {
+    "resource_id": "RES-35296",
+    "incident_number": "INC-2026-00056",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 4.54,
+    "cost": 249.7
+  },
+  {
+    "resource_id": "RES-88657",
+    "incident_number": "INC-2026-00056",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.23,
+    "cost": 423.0
+  },
+  {
+    "resource_id": "RES-98101",
+    "incident_number": "INC-2026-00057",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.52,
+    "cost": 452.0
+  },
+  {
+    "resource_id": "RES-25193",
+    "incident_number": "INC-2026-00057",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.56,
+    "cost": 109.2
+  },
+  {
+    "resource_id": "RES-12814",
+    "incident_number": "INC-2026-00057",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.81,
+    "cost": 182.65
+  },
+  {
+    "resource_id": "RES-21494",
+    "incident_number": "INC-2026-00057",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.07,
+    "cost": 278.85
+  },
+  {
+    "resource_id": "RES-82452",
+    "incident_number": "INC-2026-00057",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.63,
+    "cost": 44.1
+  },
+  {
+    "resource_id": "RES-96411",
+    "incident_number": "INC-2026-00058",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.28,
+    "cost": 439.6
+  },
+  {
+    "resource_id": "RES-71030",
+    "incident_number": "INC-2026-00058",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.4,
+    "cost": 351.0
+  },
+  {
+    "resource_id": "RES-36525",
+    "incident_number": "INC-2026-00058",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.43,
+    "cost": 643.0
+  },
+  {
+    "resource_id": "RES-25171",
+    "incident_number": "INC-2026-00058",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.28,
+    "cost": 343.2
+  },
+  {
+    "resource_id": "RES-82154",
+    "incident_number": "INC-2026-00058",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.9,
+    "cost": 49.5
+  },
+  {
+    "resource_id": "RES-95784",
+    "incident_number": "INC-2026-00058",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.61,
+    "cost": 65.25
+  },
+  {
+    "resource_id": "RES-28304",
+    "incident_number": "INC-2026-00058",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.96,
+    "cost": 496.0
+  },
+  {
+    "resource_id": "RES-33552",
+    "incident_number": "INC-2026-00059",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.28,
+    "cost": 51.2
+  },
+  {
+    "resource_id": "RES-37809",
+    "incident_number": "INC-2026-00059",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.52,
+    "cost": 220.8
+  },
+  {
+    "resource_id": "RES-22249",
+    "incident_number": "INC-2026-00059",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.16,
+    "cost": 492.8
+  },
+  {
+    "resource_id": "RES-32422",
+    "incident_number": "INC-2026-00060",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.15,
+    "cost": 315.0
+  },
+  {
+    "resource_id": "RES-52461",
+    "incident_number": "INC-2026-00060",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 0.97,
+    "cost": 97.0
+  },
+  {
+    "resource_id": "RES-68181",
+    "incident_number": "INC-2026-00060",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.59,
+    "cost": 391.3
+  },
+  {
+    "resource_id": "RES-74521",
+    "incident_number": "INC-2026-00060",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.35,
+    "cost": 164.5
+  },
+  {
+    "resource_id": "RES-48320",
+    "incident_number": "INC-2026-00060",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.02,
+    "cost": 56.1
+  },
+  {
+    "resource_id": "RES-76510",
+    "incident_number": "INC-2026-00060",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.69,
+    "cost": 468.3
+  },
+  {
+    "resource_id": "RES-69205",
+    "incident_number": "INC-2026-00060",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.94,
+    "cost": 635.2
+  },
+  {
+    "resource_id": "RES-15169",
+    "incident_number": "INC-2026-00060",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.57,
+    "cost": 361.35
+  },
+  {
+    "resource_id": "RES-29379",
+    "incident_number": "INC-2026-00061",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.81,
+    "cost": 72.4
+  },
+  {
+    "resource_id": "RES-93853",
+    "incident_number": "INC-2026-00061",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.18,
+    "cost": 254.4
+  },
+  {
+    "resource_id": "RES-74706",
+    "incident_number": "INC-2026-00061",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.14,
+    "cost": 78.5
+  },
+  {
+    "resource_id": "RES-69376",
+    "incident_number": "INC-2026-00062",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 4.39,
+    "cost": 241.45
+  },
+  {
+    "resource_id": "RES-41207",
+    "incident_number": "INC-2026-00062",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.68,
+    "cost": 327.6
+  },
+  {
+    "resource_id": "RES-51303",
+    "incident_number": "INC-2026-00062",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.09,
+    "cost": 77.25
+  },
+  {
+    "resource_id": "RES-82734",
+    "incident_number": "INC-2026-00062",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.44,
+    "cost": 189.2
+  },
+  {
+    "resource_id": "RES-67457",
+    "incident_number": "INC-2026-00062",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.48,
+    "cost": 648.0
+  },
+  {
+    "resource_id": "RES-39378",
+    "incident_number": "INC-2026-00063",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.59,
+    "cost": 461.3
+  },
+  {
+    "resource_id": "RES-85532",
+    "incident_number": "INC-2026-00063",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.99,
+    "cost": 559.3
+  },
+  {
+    "resource_id": "RES-77643",
+    "incident_number": "INC-2026-00063",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.21,
+    "cost": 96.8
+  },
+  {
+    "resource_id": "RES-36846",
+    "incident_number": "INC-2026-00063",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.47,
+    "cost": 111.75
+  },
+  {
+    "resource_id": "RES-34381",
+    "incident_number": "INC-2026-00063",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.93,
+    "cost": 693.0
+  },
+  {
+    "resource_id": "RES-11206",
+    "incident_number": "INC-2026-00063",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.95,
+    "cost": 276.5
+  },
+  {
+    "resource_id": "RES-52387",
+    "incident_number": "INC-2026-00064",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.14,
+    "cost": 45.6
+  },
+  {
+    "resource_id": "RES-88713",
+    "incident_number": "INC-2026-00064",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.56,
+    "cost": 319.2
+  },
+  {
+    "resource_id": "RES-31902",
+    "incident_number": "INC-2026-00064",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.28,
+    "cost": 728.0
+  },
+  {
+    "resource_id": "RES-80203",
+    "incident_number": "INC-2026-00064",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.88,
+    "cost": 390.4
+  },
+  {
+    "resource_id": "RES-25246",
+    "incident_number": "INC-2026-00064",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 5.85,
+    "cost": 234.0
+  },
+  {
+    "resource_id": "RES-25884",
+    "incident_number": "INC-2026-00064",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.63,
+    "cost": 130.4
+  },
+  {
+    "resource_id": "RES-28094",
+    "incident_number": "INC-2026-00064",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.72,
+    "cost": 18.0
+  },
+  {
+    "resource_id": "RES-85317",
+    "incident_number": "INC-2026-00064",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.98,
+    "cost": 319.2
+  },
+  {
+    "resource_id": "RES-63794",
+    "incident_number": "INC-2026-00065",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.53,
+    "cost": 153.0
+  },
+  {
+    "resource_id": "RES-97868",
+    "incident_number": "INC-2026-00065",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.92,
+    "cost": 514.8
+  },
+  {
+    "resource_id": "RES-61333",
+    "incident_number": "INC-2026-00065",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.92,
+    "cost": 196.8
+  },
+  {
+    "resource_id": "RES-41261",
+    "incident_number": "INC-2026-00065",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.63,
+    "cost": 365.95
+  },
+  {
+    "resource_id": "RES-26716",
+    "incident_number": "INC-2026-00065",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.63,
+    "cost": 89.65
+  },
+  {
+    "resource_id": "RES-80660",
+    "incident_number": "INC-2026-00065",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 0.59,
+    "cost": 47.2
+  },
+  {
+    "resource_id": "RES-55690",
+    "incident_number": "INC-2026-00066",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 5.8,
+    "cost": 145.0
+  },
+  {
+    "resource_id": "RES-63915",
+    "incident_number": "INC-2026-00066",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.58,
+    "cost": 183.2
+  },
+  {
+    "resource_id": "RES-37565",
+    "incident_number": "INC-2026-00066",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.61,
+    "cost": 264.4
+  },
+  {
+    "resource_id": "RES-44494",
+    "incident_number": "INC-2026-00066",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.33,
+    "cost": 266.4
+  },
+  {
+    "resource_id": "RES-74382",
+    "incident_number": "INC-2026-00066",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.7,
+    "cost": 456.0
+  },
+  {
+    "resource_id": "RES-81819",
+    "incident_number": "INC-2026-00067",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.42,
+    "cost": 133.1
+  },
+  {
+    "resource_id": "RES-67416",
+    "incident_number": "INC-2026-00067",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.46,
+    "cost": 419.9
+  },
+  {
+    "resource_id": "RES-11740",
+    "incident_number": "INC-2026-00067",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.53,
+    "cost": 122.4
+  },
+  {
+    "resource_id": "RES-86300",
+    "incident_number": "INC-2026-00067",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.53,
+    "cost": 61.2
+  },
+  {
+    "resource_id": "RES-67350",
+    "incident_number": "INC-2026-00067",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.91,
+    "cost": 160.05
+  },
+  {
+    "resource_id": "RES-69421",
+    "incident_number": "INC-2026-00067",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 2.27,
+    "cost": 158.9
+  },
+  {
+    "resource_id": "RES-35569",
+    "incident_number": "INC-2026-00067",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.35,
+    "cost": 535.0
+  },
+  {
+    "resource_id": "RES-55198",
+    "incident_number": "INC-2026-00068",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.48,
+    "cost": 81.4
+  },
+  {
+    "resource_id": "RES-35392",
+    "incident_number": "INC-2026-00068",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.66,
+    "cost": 256.2
+  },
+  {
+    "resource_id": "RES-23427",
+    "incident_number": "INC-2026-00068",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.96,
+    "cost": 124.0
+  },
+  {
+    "resource_id": "RES-64344",
+    "incident_number": "INC-2026-00068",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 4.57,
+    "cost": 297.05
+  },
+  {
+    "resource_id": "RES-19285",
+    "incident_number": "INC-2026-00068",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.69,
+    "cost": 67.25
+  },
+  {
+    "resource_id": "RES-46200",
+    "incident_number": "INC-2026-00069",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.32,
+    "cost": 185.6
+  },
+  {
+    "resource_id": "RES-55704",
+    "incident_number": "INC-2026-00069",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.43,
+    "cost": 380.1
+  },
+  {
+    "resource_id": "RES-83788",
+    "incident_number": "INC-2026-00069",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.49,
+    "cost": 349.0
+  },
+  {
+    "resource_id": "RES-92504",
+    "incident_number": "INC-2026-00069",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.96,
+    "cost": 487.2
+  },
+  {
+    "resource_id": "RES-32650",
+    "incident_number": "INC-2026-00069",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.04,
+    "cost": 101.0
+  },
+  {
+    "resource_id": "RES-95829",
+    "incident_number": "INC-2026-00070",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.7,
+    "cost": 17.5
+  },
+  {
+    "resource_id": "RES-75994",
+    "incident_number": "INC-2026-00070",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.63,
+    "cost": 130.4
+  },
+  {
+    "resource_id": "RES-59252",
+    "incident_number": "INC-2026-00070",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.07,
+    "cost": 42.8
+  },
+  {
+    "resource_id": "RES-58768",
+    "incident_number": "INC-2026-00070",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.21,
+    "cost": 128.4
+  },
+  {
+    "resource_id": "RES-11178",
+    "incident_number": "INC-2026-00070",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.78,
+    "cost": 478.0
+  },
+  {
+    "resource_id": "RES-42677",
+    "incident_number": "INC-2026-00071",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.02,
+    "cost": 456.3
+  },
+  {
+    "resource_id": "RES-38730",
+    "incident_number": "INC-2026-00071",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.55,
+    "cost": 108.5
+  },
+  {
+    "resource_id": "RES-51353",
+    "incident_number": "INC-2026-00071",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.08,
+    "cost": 102.0
+  },
+  {
+    "resource_id": "RES-18324",
+    "incident_number": "INC-2026-00071",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.57,
+    "cost": 142.8
+  },
+  {
+    "resource_id": "RES-26347",
+    "incident_number": "INC-2026-00071",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.71,
+    "cost": 259.7
+  },
+  {
+    "resource_id": "RES-90526",
+    "incident_number": "INC-2026-00071",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.68,
+    "cost": 369.2
+  },
+  {
+    "resource_id": "RES-40403",
+    "incident_number": "INC-2026-00071",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.27,
+    "cost": 181.6
+  },
+  {
+    "resource_id": "RES-98703",
+    "incident_number": "INC-2026-00071",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.68,
+    "cost": 368.0
+  },
+  {
+    "resource_id": "RES-39191",
+    "incident_number": "INC-2026-00072",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.29,
+    "cost": 83.85
+  },
+  {
+    "resource_id": "RES-17474",
+    "incident_number": "INC-2026-00072",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.24,
+    "cost": 224.0
+  },
+  {
+    "resource_id": "RES-60307",
+    "incident_number": "INC-2026-00072",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.34,
+    "cost": 133.6
+  },
+  {
+    "resource_id": "RES-71268",
+    "incident_number": "INC-2026-00073",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.25,
+    "cost": 31.25
+  },
+  {
+    "resource_id": "RES-99170",
+    "incident_number": "INC-2026-00073",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.65,
+    "cost": 165.0
+  },
+  {
+    "resource_id": "RES-40934",
+    "incident_number": "INC-2026-00073",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.22,
+    "cost": 288.8
+  },
+  {
+    "resource_id": "RES-25641",
+    "incident_number": "INC-2026-00073",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.71,
+    "cost": 314.05
+  },
+  {
+    "resource_id": "RES-14234",
+    "incident_number": "INC-2026-00073",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.62,
+    "cost": 65.5
+  },
+  {
+    "resource_id": "RES-19810",
+    "incident_number": "INC-2026-00073",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.85,
+    "cost": 409.5
+  },
+  {
+    "resource_id": "RES-26636",
+    "incident_number": "INC-2026-00073",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.68,
+    "cost": 117.6
+  },
+  {
+    "resource_id": "RES-86597",
+    "incident_number": "INC-2026-00073",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.43,
+    "cost": 57.2
+  },
+  {
+    "resource_id": "RES-96432",
+    "incident_number": "INC-2026-00074",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.23,
+    "cost": 144.95
+  },
+  {
+    "resource_id": "RES-67833",
+    "incident_number": "INC-2026-00074",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.96,
+    "cost": 217.8
+  },
+  {
+    "resource_id": "RES-79688",
+    "incident_number": "INC-2026-00074",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.98,
+    "cost": 138.6
+  },
+  {
+    "resource_id": "RES-20714",
+    "incident_number": "INC-2026-00074",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.44,
+    "cost": 344.0
+  },
+  {
+    "resource_id": "RES-45766",
+    "incident_number": "INC-2026-00074",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 0.78,
+    "cost": 50.7
+  },
+  {
+    "resource_id": "RES-73916",
+    "incident_number": "INC-2026-00074",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.85,
+    "cost": 468.0
+  },
+  {
+    "resource_id": "RES-46711",
+    "incident_number": "INC-2026-00074",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.75,
+    "cost": 220.0
+  },
+  {
+    "resource_id": "RES-80232",
+    "incident_number": "INC-2026-00074",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.04,
+    "cost": 387.2
+  },
+  {
+    "resource_id": "RES-66275",
+    "incident_number": "INC-2026-00075",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.07,
+    "cost": 242.8
+  },
+  {
+    "resource_id": "RES-82451",
+    "incident_number": "INC-2026-00075",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.21,
+    "cost": 364.7
+  },
+  {
+    "resource_id": "RES-62259",
+    "incident_number": "INC-2026-00075",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.29,
+    "cost": 83.85
+  },
+  {
+    "resource_id": "RES-39683",
+    "incident_number": "INC-2026-00075",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.45,
+    "cost": 345.0
+  },
+  {
+    "resource_id": "RES-92240",
+    "incident_number": "INC-2026-00075",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.07,
+    "cost": 707.0
+  },
+  {
+    "resource_id": "RES-95465",
+    "incident_number": "INC-2026-00075",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.17,
+    "cost": 317.0
+  },
+  {
+    "resource_id": "RES-73237",
+    "incident_number": "INC-2026-00075",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.16,
+    "cost": 252.8
+  },
+  {
+    "resource_id": "RES-18354",
+    "incident_number": "INC-2026-00075",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.45,
+    "cost": 381.5
+  },
+  {
+    "resource_id": "RES-29142",
+    "incident_number": "INC-2026-00076",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.29,
+    "cost": 263.2
+  },
+  {
+    "resource_id": "RES-17399",
+    "incident_number": "INC-2026-00076",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.58,
+    "cost": 39.5
+  },
+  {
+    "resource_id": "RES-96283",
+    "incident_number": "INC-2026-00076",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.84,
+    "cost": 431.2
+  },
+  {
+    "resource_id": "RES-87346",
+    "incident_number": "INC-2026-00076",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.39,
+    "cost": 295.6
+  },
+  {
+    "resource_id": "RES-32129",
+    "incident_number": "INC-2026-00076",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.94,
+    "cost": 77.6
+  },
+  {
+    "resource_id": "RES-81779",
+    "incident_number": "INC-2026-00076",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.92,
+    "cost": 116.8
+  },
+  {
+    "resource_id": "RES-87618",
+    "incident_number": "INC-2026-00076",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.09,
+    "cost": 109.0
+  },
+  {
+    "resource_id": "RES-71216",
+    "incident_number": "INC-2026-00076",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.63,
+    "cost": 105.95
+  },
+  {
+    "resource_id": "RES-29183",
+    "incident_number": "INC-2026-00077",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.12,
+    "cost": 412.0
+  },
+  {
+    "resource_id": "RES-26036",
+    "incident_number": "INC-2026-00077",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.03,
+    "cost": 72.1
+  },
+  {
+    "resource_id": "RES-40273",
+    "incident_number": "INC-2026-00077",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.97,
+    "cost": 53.35
+  },
+  {
+    "resource_id": "RES-49857",
+    "incident_number": "INC-2026-00077",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.88,
+    "cost": 688.0
+  },
+  {
+    "resource_id": "RES-15872",
+    "incident_number": "INC-2026-00077",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.52,
+    "cost": 201.6
+  },
+  {
+    "resource_id": "RES-31940",
+    "incident_number": "INC-2026-00077",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.52,
+    "cost": 281.6
+  },
+  {
+    "resource_id": "RES-46010",
+    "incident_number": "INC-2026-00077",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.55,
+    "cost": 163.75
+  },
+  {
+    "resource_id": "RES-42712",
+    "incident_number": "INC-2026-00078",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.54,
+    "cost": 139.7
+  },
+  {
+    "resource_id": "RES-39523",
+    "incident_number": "INC-2026-00078",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.26,
+    "cost": 56.5
+  },
+  {
+    "resource_id": "RES-46315",
+    "incident_number": "INC-2026-00078",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.3,
+    "cost": 630.0
+  },
+  {
+    "resource_id": "RES-79809",
+    "incident_number": "INC-2026-00079",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 5.93,
+    "cost": 415.1
+  },
+  {
+    "resource_id": "RES-90594",
+    "incident_number": "INC-2026-00079",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.34,
+    "cost": 534.0
+  },
+  {
+    "resource_id": "RES-91612",
+    "incident_number": "INC-2026-00079",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.05,
+    "cost": 84.0
+  },
+  {
+    "resource_id": "RES-35363",
+    "incident_number": "INC-2026-00080",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.12,
+    "cost": 169.6
+  },
+  {
+    "resource_id": "RES-84581",
+    "incident_number": "INC-2026-00080",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.2,
+    "cost": 176.0
+  },
+  {
+    "resource_id": "RES-29022",
+    "incident_number": "INC-2026-00080",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.8,
+    "cost": 44.0
+  },
+  {
+    "resource_id": "RES-15956",
+    "incident_number": "INC-2026-00080",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.92,
+    "cost": 484.4
+  },
+  {
+    "resource_id": "RES-72313",
+    "incident_number": "INC-2026-00080",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.45,
+    "cost": 451.5
+  },
+  {
+    "resource_id": "RES-32825",
+    "incident_number": "INC-2026-00080",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.15,
+    "cost": 139.75
+  },
+  {
+    "resource_id": "RES-25280",
+    "incident_number": "INC-2026-00080",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.73,
+    "cost": 269.2
+  },
+  {
+    "resource_id": "RES-15707",
+    "incident_number": "INC-2026-00080",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.34,
+    "cost": 108.5
+  },
+  {
+    "resource_id": "RES-96311",
+    "incident_number": "INC-2026-00081",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.82,
+    "cost": 545.6
+  },
+  {
+    "resource_id": "RES-52546",
+    "incident_number": "INC-2026-00081",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.7,
+    "cost": 67.5
+  },
+  {
+    "resource_id": "RES-21347",
+    "incident_number": "INC-2026-00081",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.0,
+    "cost": 600.0
+  },
+  {
+    "resource_id": "RES-73748",
+    "incident_number": "INC-2026-00081",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.24,
+    "cost": 340.6
+  },
+  {
+    "resource_id": "RES-85634",
+    "incident_number": "INC-2026-00081",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.5,
+    "cost": 600.0
+  },
+  {
+    "resource_id": "RES-38663",
+    "incident_number": "INC-2026-00081",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.4,
+    "cost": 352.0
+  },
+  {
+    "resource_id": "RES-23215",
+    "incident_number": "INC-2026-00081",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.68,
+    "cost": 294.4
+  },
+  {
+    "resource_id": "RES-31667",
+    "incident_number": "INC-2026-00082",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 3.12,
+    "cost": 312.0
+  },
+  {
+    "resource_id": "RES-14735",
+    "incident_number": "INC-2026-00082",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.15,
+    "cost": 338.25
+  },
+  {
+    "resource_id": "RES-59111",
+    "incident_number": "INC-2026-00082",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.61,
+    "cost": 368.8
+  },
+  {
+    "resource_id": "RES-53494",
+    "incident_number": "INC-2026-00082",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.32,
+    "cost": 432.0
+  },
+  {
+    "resource_id": "RES-81637",
+    "incident_number": "INC-2026-00082",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.29,
+    "cost": 183.2
+  },
+  {
+    "resource_id": "RES-57020",
+    "incident_number": "INC-2026-00082",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.67,
+    "cost": 166.75
+  },
+  {
+    "resource_id": "RES-31021",
+    "incident_number": "INC-2026-00082",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.44,
+    "cost": 355.2
+  },
+  {
+    "resource_id": "RES-70342",
+    "incident_number": "INC-2026-00083",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.18,
+    "cost": 127.2
+  },
+  {
+    "resource_id": "RES-25035",
+    "incident_number": "INC-2026-00083",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.04,
+    "cost": 332.2
+  },
+  {
+    "resource_id": "RES-99722",
+    "incident_number": "INC-2026-00083",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.32,
+    "cost": 512.4
+  },
+  {
+    "resource_id": "RES-66740",
+    "incident_number": "INC-2026-00084",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.02,
+    "cost": 281.4
+  },
+  {
+    "resource_id": "RES-75107",
+    "incident_number": "INC-2026-00084",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.11,
+    "cost": 244.4
+  },
+  {
+    "resource_id": "RES-13208",
+    "incident_number": "INC-2026-00084",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.34,
+    "cost": 87.1
+  },
+  {
+    "resource_id": "RES-78530",
+    "incident_number": "INC-2026-00084",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.17,
+    "cost": 29.25
+  },
+  {
+    "resource_id": "RES-74235",
+    "incident_number": "INC-2026-00084",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 6.17,
+    "cost": 154.25
+  },
+  {
+    "resource_id": "RES-80455",
+    "incident_number": "INC-2026-00084",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.86,
+    "cost": 510.9
+  },
+  {
+    "resource_id": "RES-58670",
+    "incident_number": "INC-2026-00084",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.83,
+    "cost": 273.2
+  },
+  {
+    "resource_id": "RES-15165",
+    "incident_number": "INC-2026-00084",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.11,
+    "cost": 488.8
+  },
+  {
+    "resource_id": "RES-62952",
+    "incident_number": "INC-2026-00085",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.57,
+    "cost": 605.6
+  },
+  {
+    "resource_id": "RES-62314",
+    "incident_number": "INC-2026-00085",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 3.31,
+    "cost": 82.75
+  },
+  {
+    "resource_id": "RES-82952",
+    "incident_number": "INC-2026-00085",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.03,
+    "cost": 276.65
+  },
+  {
+    "resource_id": "RES-38079",
+    "incident_number": "INC-2026-00086",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.37,
+    "cost": 189.6
+  },
+  {
+    "resource_id": "RES-85975",
+    "incident_number": "INC-2026-00086",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 7.34,
+    "cost": 293.6
+  },
+  {
+    "resource_id": "RES-66364",
+    "incident_number": "INC-2026-00086",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 2.37,
+    "cost": 130.35
+  },
+  {
+    "resource_id": "RES-91919",
+    "incident_number": "INC-2026-00087",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.36,
+    "cost": 94.4
+  },
+  {
+    "resource_id": "RES-82593",
+    "incident_number": "INC-2026-00087",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.67,
+    "cost": 767.0
+  },
+  {
+    "resource_id": "RES-44660",
+    "incident_number": "INC-2026-00087",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 6.84,
+    "cost": 684.0
+  },
+  {
+    "resource_id": "RES-82975",
+    "incident_number": "INC-2026-00087",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.63,
+    "cost": 163.0
+  },
+  {
+    "resource_id": "RES-37614",
+    "incident_number": "INC-2026-00087",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.21,
+    "cost": 176.55
+  },
+  {
+    "resource_id": "RES-57454",
+    "incident_number": "INC-2026-00087",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.63,
+    "cost": 199.65
+  },
+  {
+    "resource_id": "RES-54544",
+    "incident_number": "INC-2026-00087",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.8,
+    "cost": 280.0
+  },
+  {
+    "resource_id": "RES-37764",
+    "incident_number": "INC-2026-00087",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 2.56,
+    "cost": 102.4
+  },
+  {
+    "resource_id": "RES-49940",
+    "incident_number": "INC-2026-00088",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 5.33,
+    "cost": 133.25
+  },
+  {
+    "resource_id": "RES-98312",
+    "incident_number": "INC-2026-00088",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.78,
+    "cost": 19.5
+  },
+  {
+    "resource_id": "RES-88697",
+    "incident_number": "INC-2026-00088",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.18,
+    "cost": 76.7
+  },
+  {
+    "resource_id": "RES-17188",
+    "incident_number": "INC-2026-00089",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.54,
+    "cost": 283.2
+  },
+  {
+    "resource_id": "RES-69120",
+    "incident_number": "INC-2026-00089",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.45,
+    "cost": 545.0
+  },
+  {
+    "resource_id": "RES-52840",
+    "incident_number": "INC-2026-00089",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.96,
+    "cost": 387.4
+  },
+  {
+    "resource_id": "RES-34486",
+    "incident_number": "INC-2026-00089",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.58,
+    "cost": 64.5
+  },
+  {
+    "resource_id": "RES-43070",
+    "incident_number": "INC-2026-00089",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 6.02,
+    "cost": 391.3
+  },
+  {
+    "resource_id": "RES-84571",
+    "incident_number": "INC-2026-00090",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.18,
+    "cost": 414.4
+  },
+  {
+    "resource_id": "RES-23375",
+    "incident_number": "INC-2026-00090",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.68,
+    "cost": 109.2
+  },
+  {
+    "resource_id": "RES-58899",
+    "incident_number": "INC-2026-00090",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.01,
+    "cost": 130.65
+  },
+  {
+    "resource_id": "RES-34181",
+    "incident_number": "INC-2026-00091",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.39,
+    "cost": 431.2
+  },
+  {
+    "resource_id": "RES-48871",
+    "incident_number": "INC-2026-00091",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.53,
+    "cost": 194.15
+  },
+  {
+    "resource_id": "RES-61205",
+    "incident_number": "INC-2026-00091",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.89,
+    "cost": 482.3
+  },
+  {
+    "resource_id": "RES-28537",
+    "incident_number": "INC-2026-00091",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.25,
+    "cost": 340.0
+  },
+  {
+    "resource_id": "RES-89144",
+    "incident_number": "INC-2026-00092",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 1.38,
+    "cost": 110.4
+  },
+  {
+    "resource_id": "RES-65701",
+    "incident_number": "INC-2026-00092",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.58,
+    "cost": 530.6
+  },
+  {
+    "resource_id": "RES-23379",
+    "incident_number": "INC-2026-00092",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 5.21,
+    "cost": 338.65
+  },
+  {
+    "resource_id": "RES-97866",
+    "incident_number": "INC-2026-00092",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 1.16,
+    "cost": 46.4
+  },
+  {
+    "resource_id": "RES-81993",
+    "incident_number": "INC-2026-00092",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.77,
+    "cost": 427.35
+  },
+  {
+    "resource_id": "RES-66585",
+    "incident_number": "INC-2026-00092",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.41,
+    "cost": 352.8
+  },
+  {
+    "resource_id": "RES-38204",
+    "incident_number": "INC-2026-00093",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.2,
+    "cost": 496.0
+  },
+  {
+    "resource_id": "RES-79193",
+    "incident_number": "INC-2026-00093",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 4.92,
+    "cost": 492.0
+  },
+  {
+    "resource_id": "RES-98816",
+    "incident_number": "INC-2026-00093",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.0,
+    "cost": 130.0
+  },
+  {
+    "resource_id": "RES-39312",
+    "incident_number": "INC-2026-00094",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.6,
+    "cost": 462.0
+  },
+  {
+    "resource_id": "RES-93536",
+    "incident_number": "INC-2026-00094",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.6,
+    "cost": 288.0
+  },
+  {
+    "resource_id": "RES-63885",
+    "incident_number": "INC-2026-00094",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.56,
+    "cost": 114.0
+  },
+  {
+    "resource_id": "RES-99145",
+    "incident_number": "INC-2026-00094",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.91,
+    "cost": 325.05
+  },
+  {
+    "resource_id": "RES-30162",
+    "incident_number": "INC-2026-00094",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.53,
+    "cost": 107.1
+  },
+  {
+    "resource_id": "RES-15569",
+    "incident_number": "INC-2026-00094",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 6.99,
+    "cost": 279.6
+  },
+  {
+    "resource_id": "RES-98997",
+    "incident_number": "INC-2026-00094",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 1.71,
+    "cost": 94.05
+  },
+  {
+    "resource_id": "RES-98423",
+    "incident_number": "INC-2026-00095",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 4.73,
+    "cost": 378.4
+  },
+  {
+    "resource_id": "RES-65324",
+    "incident_number": "INC-2026-00095",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 0.51,
+    "cost": 33.15
+  },
+  {
+    "resource_id": "RES-56610",
+    "incident_number": "INC-2026-00095",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.63,
+    "cost": 199.65
+  },
+  {
+    "resource_id": "RES-34430",
+    "incident_number": "INC-2026-00095",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 7.05,
+    "cost": 458.25
+  },
+  {
+    "resource_id": "RES-34502",
+    "incident_number": "INC-2026-00095",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.8,
+    "cost": 429.0
+  },
+  {
+    "resource_id": "RES-28730",
+    "incident_number": "INC-2026-00095",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 6.31,
+    "cost": 347.05
+  },
+  {
+    "resource_id": "RES-49647",
+    "incident_number": "INC-2026-00095",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 6.16,
+    "cost": 492.8
+  },
+  {
+    "resource_id": "RES-92127",
+    "incident_number": "INC-2026-00096",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 1.04,
+    "cost": 67.6
+  },
+  {
+    "resource_id": "RES-54643",
+    "incident_number": "INC-2026-00096",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.43,
+    "cost": 100.1
+  },
+  {
+    "resource_id": "RES-83241",
+    "incident_number": "INC-2026-00096",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 7.69,
+    "cost": 769.0
+  },
+  {
+    "resource_id": "RES-11963",
+    "incident_number": "INC-2026-00096",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 1.8,
+    "cost": 180.0
+  },
+  {
+    "resource_id": "RES-37158",
+    "incident_number": "INC-2026-00096",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 3.5,
+    "cost": 140.0
+  },
+  {
+    "resource_id": "RES-24030",
+    "incident_number": "INC-2026-00096",
+    "role": "DevOps Engineer",
+    "team": "Production Support",
+    "hourly_rate": 65,
+    "hours_spent": 2.85,
+    "cost": 185.25
+  },
+  {
+    "resource_id": "RES-15460",
+    "incident_number": "INC-2026-00096",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 0.91,
+    "cost": 22.75
+  },
+  {
+    "resource_id": "RES-97191",
+    "incident_number": "INC-2026-00097",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 7.09,
+    "cost": 567.2
+  },
+  {
+    "resource_id": "RES-69745",
+    "incident_number": "INC-2026-00097",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 3.29,
+    "cost": 263.2
+  },
+  {
+    "resource_id": "RES-81486",
+    "incident_number": "INC-2026-00097",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 2.12,
+    "cost": 53.0
+  },
+  {
+    "resource_id": "RES-53827",
+    "incident_number": "INC-2026-00097",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.54,
+    "cost": 181.6
+  },
+  {
+    "resource_id": "RES-86289",
+    "incident_number": "INC-2026-00097",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 4.15,
+    "cost": 103.75
+  },
+  {
+    "resource_id": "RES-64616",
+    "incident_number": "INC-2026-00097",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 0.58,
+    "cost": 31.9
+  },
+  {
+    "resource_id": "RES-58448",
+    "incident_number": "INC-2026-00098",
+    "role": "L2 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 40,
+    "hours_spent": 4.46,
+    "cost": 178.4
+  },
+  {
+    "resource_id": "RES-40011",
+    "incident_number": "INC-2026-00098",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 1.76,
+    "cost": 123.2
+  },
+  {
+    "resource_id": "RES-52726",
+    "incident_number": "INC-2026-00098",
+    "role": "L1 Support Engineer",
+    "team": "Production Support",
+    "hourly_rate": 25,
+    "hours_spent": 1.89,
+    "cost": 47.25
+  },
+  {
+    "resource_id": "RES-76018",
+    "incident_number": "INC-2026-00098",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 2.74,
+    "cost": 219.2
+  },
+  {
+    "resource_id": "RES-22261",
+    "incident_number": "INC-2026-00099",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 6.49,
+    "cost": 454.3
+  },
+  {
+    "resource_id": "RES-27002",
+    "incident_number": "INC-2026-00099",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 0.56,
+    "cost": 56.0
+  },
+  {
+    "resource_id": "RES-64605",
+    "incident_number": "INC-2026-00099",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 2.27,
+    "cost": 227.0
+  },
+  {
+    "resource_id": "RES-37765",
+    "incident_number": "INC-2026-00099",
+    "role": "Technical Lead",
+    "team": "Production Support",
+    "hourly_rate": 100,
+    "hours_spent": 5.57,
+    "cost": 557.0
+  },
+  {
+    "resource_id": "RES-40728",
+    "incident_number": "INC-2026-00099",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 3.22,
+    "cost": 177.1
+  },
+  {
+    "resource_id": "RES-90329",
+    "incident_number": "INC-2026-00099",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 4.38,
+    "cost": 306.6
+  },
+  {
+    "resource_id": "RES-34725",
+    "incident_number": "INC-2026-00099",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 5.25,
+    "cost": 288.75
+  },
+  {
+    "resource_id": "RES-53334",
+    "incident_number": "INC-2026-00099",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.3,
+    "cost": 401.5
+  },
+  {
+    "resource_id": "RES-69994",
+    "incident_number": "INC-2026-00100",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.43,
+    "cost": 434.4
+  },
+  {
+    "resource_id": "RES-19582",
+    "incident_number": "INC-2026-00100",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.59,
+    "cost": 41.3
+  },
+  {
+    "resource_id": "RES-47448",
+    "incident_number": "INC-2026-00100",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 3.28,
+    "cost": 229.6
+  },
+  {
+    "resource_id": "RES-14778",
+    "incident_number": "INC-2026-00100",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 7.52,
+    "cost": 526.4
+  },
+  {
+    "resource_id": "RES-19814",
+    "incident_number": "INC-2026-00100",
+    "role": "Incident Manager",
+    "team": "Production Support",
+    "hourly_rate": 80,
+    "hours_spent": 5.99,
+    "cost": 479.2
+  },
+  {
+    "resource_id": "RES-92705",
+    "incident_number": "INC-2026-00100",
+    "role": "Application Engineer",
+    "team": "Production Support",
+    "hourly_rate": 55,
+    "hours_spent": 7.9,
+    "cost": 434.5
+  },
+  {
+    "resource_id": "RES-88608",
+    "incident_number": "INC-2026-00100",
+    "role": "Database Engineer",
+    "team": "Production Support",
+    "hourly_rate": 70,
+    "hours_spent": 0.74,
+    "cost": 51.8
+  }
+]
